@@ -1,0 +1,13 @@
+# Godot 4
+.godot/
+/android/
+export.cfg
+export_credentials.cfg
+*.translation
+
+# Exported builds
+/build/
+/export/
+
+# macOS
+.DS_Store
