@@ -1,0 +1,96 @@
+{
+  "ledger_intro": "Brindle Hollow and the camp on the South Road are the crowds on this road. Each spun person is a turn of the appearance boxes: body, hair, hood, and coat. A hood hides the hair. Below, every quest and the person who gives it. People with no errand are listed so the gap is visible.",
+  "names": ["Maret", "Holn", "Sedge", "Brin", "Calder", "Ness", "Wynn", "Tor", "Ila", "Pim", "Rue", "Ash", "Col", "Vetch", "Harth", "Dorr", "Keel", "Sarn", "Yew", "Moss", "Bex", "Tarn", "Fenna", "Joss"],
+  "bodies": ["slight", "lean", "average", "broad", "sturdy", "stooped", "small", "tall"],
+  "hairs": ["cropped", "long_braid", "tousled", "shoulder_loose"],
+  "hoods": ["wool_hood", "fur_lined_hood"],
+  "garments": ["patched_cloak", "plain_robe", "long_coat"],
+  "body_words": {
+    "slight": "a slight frame",
+    "lean": "a lean frame",
+    "average": "an average frame",
+    "broad": "a broad frame",
+    "sturdy": "a sturdy frame",
+    "stooped": "a stooped frame",
+    "small": "a small frame",
+    "tall": "a tall frame"
+  },
+  "hair_words": {
+    "cropped": "cropped hair",
+    "long_braid": "a long braid",
+    "tousled": "tousled hair",
+    "shoulder_loose": "loose hair at the shoulder"
+  },
+  "hood_words": {
+    "wool_hood": "a wool hood, hair hidden",
+    "fur_lined_hood": "a fur-lined hood, hair hidden"
+  },
+  "garment_words": {
+    "patched_cloak": "a patched cloak",
+    "plain_robe": "a plain robe",
+    "long_coat": "a long coat"
+  },
+  "stories": [
+    "{name} {does}. They have kept to {where} since the rain shut the south track.",
+    "{name} {does}. They will say so if you stop. They do not ask to join the party.",
+    "People in {where} know {name}, who {does}.",
+    "{name} came with a bundle and stayed. {name} {does}."
+  ],
+  "trades": [
+    {"does": "sets a heel of bread aside for whoever comes in late", "quest": "heel"},
+    {"does": "mends wool before the wind gets into it", "quest": ""},
+    {"does": "watches the gate after dusk", "quest": "sky"},
+    {"does": "carries water drawn before the rain muddied the well", "quest": ""},
+    {"does": "stacks kindling under the eaves", "quest": "wood"},
+    {"does": "knows which dog belongs at which door", "quest": ""},
+    {"does": "keeps a list of who left and who has not come back", "quest": "word"},
+    {"does": "keeps a basket of roots by the stall", "quest": "heel"}
+  ],
+  "quests": {
+    "heel": {
+      "title": "A heel for the late walker",
+      "ask": "{name} asks for one piece of food, a heel set aside for whoever comes in late.",
+      "done": "You leave the food. {name} sets the heel where a late walker will find it."
+    },
+    "wood": {
+      "title": "Kindling under the eaves",
+      "ask": "{name} asks for one piece of firewood, stacked under the eaves.",
+      "done": "The wood goes under the eaves. {name} says the fire can last this watch."
+    },
+    "sky": {
+      "title": "Look at the sky",
+      "ask": "{name} asks you to look at the sky in Brindle Hollow and say whether the light is wrong.",
+      "done": "You tell {name} the light is there, and a little wrong. They seem to have expected that."
+    },
+    "word": {
+      "title": "A sentence to carry",
+      "ask": "{name} asks you to tell {other} that the stall fire is still lit.",
+      "done": "{other} hears it and nods. The sentence was the whole errand."
+    }
+  },
+  "places": {
+    "brindle": {
+      "slots": [[3, 4], [12, 4], [22, 4], [32, 4], [8, 10], [28, 10], [4, 12], [26, 12], [8, 15], [28, 15], [4, 19], [32, 19]]
+    },
+    "south_road": {
+      "slots": [[3, 5], [12, 7], [15, 9], [4, 16], [4, 24], [4, 33]]
+    }
+  },
+  "story_quests": [
+    {"who": "Auntie Bresk", "where": "Brindle Hollow, the gate", "quest": "The name on the gate", "note": "She can give you the name Edrun. Keeping the name does not restore them, recruit them, or send them away."},
+    {"who": "Nim", "where": "Brindle Hollow, the drying stall", "quest": "Teach the town the making", "note": "Open once the camp has heard the choice. Teaching the town is what the next season inherits."},
+    {"who": "Pell", "where": "Brindle Hollow, the cloth stall", "quest": "Barter for firewood", "note": "Need sets the price. A rogue in the party can take from the stall, and being caught costs town trust."},
+    {"who": "Ossa", "where": "Brindle Hollow, by the fire", "quest": "A second voice, and Help Heal Fix", "note": "The chorus is a song bonus. Singing to end the plague is a different ask."},
+    {"who": "Tavi", "where": "Brindle Hollow", "quest": "Keep the making out of a child's hands", "note": "Telling them to ask Nim raises trust with Tavi and with Bresk."},
+    {"who": "The tree shrine", "where": "Brindle Hollow", "quest": "Read the Scattered Page aloud", "note": "A margin comment changes Help Heal Fix. The page is not a spell until a voice reads it."},
+    {"who": "The hearth", "where": "Brindle Hollow", "quest": "Songs, a rest, and the season turn", "note": "The hearth is a place, not a person. The aurora is not in the square."},
+    {"who": "Camp elder and camp healer", "where": "the winter camp", "quest": "The dose", "note": "Teach the camp, carry it on to teach the town, or keep it in the party. Keeping it is a story mark, not a combat Sigil."},
+    {"who": "The mid-road cairn", "where": "the South Road", "quest": "The one cache", "note": "Restock it, use it, or scar it. A rogue can open a Kept cache once without scarring it."},
+    {"who": "The southern road sign", "where": "the South Road", "quest": "The name Edrun", "note": "The sign can give the name if the gate did not."},
+    {"who": "Bram", "where": "the South Road, south of the sign", "quest": "Blankets north", "note": "Bram waits. In the meeting, Send Bram north uses an open window. Running leaves Bram behind."},
+    {"who": "Edrun", "where": "the South Road", "quest": "No errand", "note": "The meeting counts sentences. Edrun is not restored, recruited, or sent away."},
+    {"who": "Linnet Cairn", "where": "the gate, and the camp", "quest": "No errand", "note": "Linnet keeps score and does not fight. The rival mirrors your class."},
+    {"who": "The sky", "where": "Brindle Hollow", "quest": "No errand", "note": "Look up on purpose. That is the only town view with the aurora. Some spun people ask you to do it and come back."},
+    {"who": "The drowned pit", "where": "the South Road", "quest": "No errand", "note": "A spoon. Leave it. A hunter in the party can read the tracks."}
+  ]
+}

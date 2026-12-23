@@ -1,0 +1,112 @@
+[
+  {
+    "id": "clergy",
+    "name": "Clergy",
+    "companion": "Oren",
+    "implement": "Iron-shod staff and stole",
+    "blurb": "Remembrance as liturgy. Core songs are stronger when you lead them.",
+    "approved": true
+  },
+  {
+    "id": "wanderer",
+    "name": "Wanderer",
+    "companion": "Cass",
+    "implement": "Long staff, cord, and pack",
+    "blurb": "The road, the pack, the fold in the ground. While you guide, a night without fire marks the guide and not the whole party.",
+    "approved": true
+  },
+  {
+    "id": "prophet",
+    "name": "Prophet",
+    "companion": "Io",
+    "implement": "Listening horn",
+    "blurb": "You can tell how long until the next flare. You do not choose when it comes.",
+    "approved": true
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter",
+    "companion": "Reed",
+    "implement": "Spear and knife",
+    "blurb": "You read tracks. A marked threat makes the next moment hesitate. It does not unwrite anyone.",
+    "approved": true
+  },
+  {
+    "id": "gatherer",
+    "name": "Gatherer",
+    "companion": "Sef",
+    "implement": "Herb knife and basket",
+    "blurb": "Food, medicine, the dose. A dose can lift Stunned, Shiver, or Strain. It does not lift a Sigil.",
+    "approved": true
+  },
+  {
+    "id": "coder",
+    "name": "Coder",
+    "companion": "Quill",
+    "implement": "Notebook, stylus, and patched cord",
+    "blurb": "You treat the signal as text: a margin note, a piece set aside. An open comment steadies a song.",
+    "approved": true
+  },
+  {
+    "id": "bard",
+    "name": "Bard",
+    "companion": "Lark",
+    "implement": "Drum",
+    "blurb": "A chorus needs other voices. Alone, the line is thin. With a second voice it can hold.",
+    "approved": true
+  },
+  {
+    "id": "prince",
+    "name": "Prince",
+    "companion": "Alden",
+    "implement": "Staff of office",
+    "blurb": "Your word is the weight. Spoken where people can hear it, the square carries it.",
+    "approved": true
+  },
+  {
+    "id": "shaman",
+    "name": "Shaman",
+    "companion": "Sera",
+    "implement": "Hand-fire and a practice bowl",
+    "blurb": "An ordinary practitioner. The gift is teaching and practice. Shamans never mutate. There is no ceremony in the work, only showing the next pair of hands.",
+    "approved": true
+  },
+  {
+    "id": "woven",
+    "name": "Woven",
+    "companion": "Wick",
+    "implement": "Wool coat and a brass seam",
+    "blurb": "Human, and woven. Wool clothing, brass seams, nothing chrome and nothing neon. You can negotiate the Circuit inside yourself. It costs memory. The rival does not share that cost. The mirror is the role.",
+    "approved": true
+  },
+  {
+    "id": "rogue",
+    "name": "Rogue",
+    "companion": "Peck",
+    "implement": "A key and quiet hands",
+    "art": "placeholder",
+    "blurb": "Locks, quiet hands and the back way through. Opens Kept caches and sealed doors without breaking them, slips past gates, and barters off the books. Getting caught stealing from a town loses that town's trust. Light Air bonds. An ordinary human: no native Circuit, no ceremonies.",
+    "draft": true,
+    "draft_lore": "An ordinary human: not mutated, no native Circuit.\n\nThe canopy barter towns barred their gates more often than they opened them, but trade did not stop. It went around. Rogues knew those ways: the loose board, the cache latch that turns only one way, the path behind the stalls. Towns distrusted them and still needed them, because a sealed door was sometimes the only door left, and someone had to open it without breaking it.\n\nIn play: locks, quiet hands and the back way. Opens Kept caches and sealed doors without breaking them, slips gates, and barters off the books. Light Air bonds. Theft has a cost: being caught taking from a town loses that town's trust. Away from a lock or a back way, the work is thin."
+  },
+  {
+    "id": "ferryman",
+    "name": "Ferryman",
+    "companion": "Holl",
+    "implement": "Pole and a working boat's cord",
+    "art": "placeholder",
+    "blurb": "Water and crossings. Moves the party over swollen rivers, lakes and flooded crossings that other classes must walk around, reads flood and ebb, and keeps a boat in working order. Strongest at season turns. Leads into the endgame refugee boat and the voyage south. Stable Water bonds. An ordinary human: no native Circuit, no ceremonies.",
+    "draft": true,
+    "draft_lore": "An ordinary human: not mutated, no native Circuit.\n\nThe canopy towns sat in sheltered hot spots, but every road between them met open water or a swollen winter river sooner or later. Ferrymen kept those crossings: they poled boats across rivers and lakes, watched the flood for the week it would rise and the morning it would fall, and carried people, food and medicine bank to bank when the long way round cost too much. In the plague years, a Ferryman's reading of flood and ebb could decide whether a town got its doses before the cold closed in.\n\nWater, crossings and carrying people across. Moves the party over swollen rivers, lakes and flooded crossings that other classes must walk around, reads flood and ebb, and keeps a boat in working order. Stable Water bonds (medicine and clearing; Water breaks if used to hide truth). Strongest at season turns, when crossings open and close. The Ferryman's work leads into the endgame refugee boat and the voyage south. Static resistance is mid-tier.\n\nWeakness: away from rivers and crossings, on dry inland roads, the Ferryman has little to offer."
+  },
+  {
+    "id": "graveyard",
+    "name": "Graveyard Keeper",
+    "companion": "Marlow",
+    "implement": "Lamp and a ledger",
+    "art": "placeholder",
+    "blurb": "The dead's names, markers and ledgers. Recovers a ghoul's former name from stones and ledgers, which makes recognition windows easier to open. Can never restore, recruit or banish a ghoul: they keep the name, not the person. The work is practical, with no rites. Stable Earth/Spirit bonds and highly resistant. An ordinary human: no native Circuit, no ceremonies.",
+    "draft": true,
+    "draft_lore": "An ordinary human: not mutated, no native Circuit.\n\nThe plague years filled the burial grounds faster than anyone could keep track. Graveyard Keepers did the plain work: digging, setting and mending markers, and writing each burial's true name in a ledger. When some people came back to the edges of town as ghouls, the ledgers still held the former names. A Keeper keeps those names. The name is all that can be kept.\n\nIn play: names, markers and ledgers. Recovering a former name makes a recognition window easier to open. The Graveyard Keeper can never restore, recruit or banish a ghoul. The work is digging, mending markers and keeping the ledger. No rites. Where no ledger or marker survives, there may be no former name to recover."
+  }
+]

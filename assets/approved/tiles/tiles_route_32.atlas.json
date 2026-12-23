@@ -1,0 +1,596 @@
+{
+ "snow_0": {
+  "x": 0,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "ground",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: wet grass and mud (name kept from pass 2)"
+ },
+ "snow_1": {
+  "x": 32,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "ground",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: wet grass, rain-flattened streaks"
+ },
+ "snow_2": {
+  "x": 64,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "ground",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: wet grass tufts with rain glints"
+ },
+ "snow_3": {
+  "x": 96,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "ground",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: mud strip with boot prints"
+ },
+ "trail_0": {
+  "x": 128,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "ground",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: mud trail with puddle"
+ },
+ "trail_1": {
+  "x": 160,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "ground",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: mud trail with puddle"
+ },
+ "snow_drift": {
+  "x": 192,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "decal",
+  "pivot": [
+   16,
+   31
+  ],
+  "desc": "pass 3: rain puddle / mud hollow decal"
+ },
+ "snow_footprints": {
+  "x": 224,
+  "y": 0,
+  "w": 32,
+  "h": 32,
+  "group": "ground",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: boot prints in mud"
+ },
+ "trail_on_snow_tl": {
+  "x": 0,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_t": {
+  "x": 32,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_tr": {
+  "x": 64,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_l": {
+  "x": 0,
+  "y": 64,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_c": {
+  "x": 32,
+  "y": 64,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_r": {
+  "x": 64,
+  "y": 64,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_bl": {
+  "x": 0,
+  "y": 96,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_b": {
+  "x": 32,
+  "y": 96,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_br": {
+  "x": 64,
+  "y": 96,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block9"
+ },
+ "trail_on_snow_block9": {
+  "x": 0,
+  "y": 32,
+  "w": 96,
+  "h": 96,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: mud trail on wet grass, 3x3 autotile"
+ },
+ "trail_on_snow_ibr": {
+  "x": 96,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block4"
+ },
+ "trail_on_snow_ibl": {
+  "x": 128,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block4"
+ },
+ "trail_on_snow_itr": {
+  "x": 96,
+  "y": 64,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block4"
+ },
+ "trail_on_snow_itl": {
+  "x": 128,
+  "y": 64,
+  "w": 32,
+  "h": 32,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "block": "trail_on_snow_block4"
+ },
+ "trail_on_snow_block4": {
+  "x": 96,
+  "y": 32,
+  "w": 64,
+  "h": 64,
+  "group": "autotile",
+  "pivot": [
+   0,
+   0
+  ],
+  "desc": "pass 3: mud trail on wet grass, inner corners"
+ },
+ "rocks_0": {
+  "x": 160,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "rocks_1": {
+  "x": 192,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "rocks_2": {
+  "x": 224,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "shrub_0": {
+  "x": 256,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "shrub_1": {
+  "x": 288,
+  "y": 32,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "spruce_0": {
+  "x": 0,
+  "y": 128,
+  "w": 32,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   16,
+   63
+  ],
+  "desc": "pass 3: rain-dark spruce"
+ },
+ "spruce_1": {
+  "x": 32,
+  "y": 128,
+  "w": 32,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   16,
+   63
+  ],
+  "desc": "pass 3: rain-dark spruce"
+ },
+ "cairn_earth_ancestor": {
+  "x": 64,
+  "y": 128,
+  "w": 32,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   16,
+   63
+  ],
+  "desc": "pass 3: damp mossy stone"
+ },
+ "cache_restocked": {
+  "x": 96,
+  "y": 128,
+  "w": 64,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   32,
+   63
+  ],
+  "desc": "pass 3: moss-damp stone cache"
+ },
+ "cache_scarred": {
+  "x": 160,
+  "y": 128,
+  "w": 64,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   32,
+   63
+  ],
+  "desc": "pass 3: moss-damp scarred cache with puddle"
+ },
+ "camp_tent": {
+  "x": 224,
+  "y": 128,
+  "w": 64,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   32,
+   63
+  ],
+  "desc": "pass 3: rain-dark canvas tent"
+ },
+ "route_gate_open": {
+  "x": 0,
+  "y": 192,
+  "w": 96,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   48,
+   63
+  ]
+ },
+ "route_gate_closed": {
+  "x": 96,
+  "y": 192,
+  "w": 96,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   48,
+   63
+  ]
+ },
+ "lantern_post_f0": {
+  "x": 192,
+  "y": 192,
+  "w": 32,
+  "h": 64,
+  "group": "anim",
+  "pivot": [
+   16,
+   63
+  ],
+  "anim": {
+   "name": "lantern_post",
+   "index": 0,
+   "frames": 2,
+   "fps": 3,
+   "loop": true
+  }
+ },
+ "lantern_post_f1": {
+  "x": 224,
+  "y": 192,
+  "w": 32,
+  "h": 64,
+  "group": "anim",
+  "pivot": [
+   16,
+   63
+  ],
+  "anim": {
+   "name": "lantern_post",
+   "index": 1,
+   "frames": 2,
+   "fps": 3,
+   "loop": true
+  }
+ },
+ "campfire_f0": {
+  "x": 0,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "anim",
+  "pivot": [
+   16,
+   31
+  ],
+  "anim": {
+   "name": "campfire",
+   "index": 0,
+   "frames": 3,
+   "fps": 6,
+   "loop": true
+  }
+ },
+ "campfire_f1": {
+  "x": 32,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "anim",
+  "pivot": [
+   16,
+   31
+  ],
+  "anim": {
+   "name": "campfire",
+   "index": 1,
+   "frames": 3,
+   "fps": 6,
+   "loop": true
+  }
+ },
+ "campfire_f2": {
+  "x": 64,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "anim",
+  "pivot": [
+   16,
+   31
+  ],
+  "anim": {
+   "name": "campfire",
+   "index": 2,
+   "frames": 3,
+   "fps": 6,
+   "loop": true
+  }
+ },
+ "bedroll_rolled": {
+  "x": 96,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "bedroll_laid": {
+  "x": 128,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "crate_snow": {
+  "x": 160,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ],
+  "desc": "pass 3: rain-wet supply crate"
+ },
+ "pack": {
+  "x": 192,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "stone_wall_h": {
+  "x": 224,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "stone_wall_v": {
+  "x": 256,
+  "y": 256,
+  "w": 32,
+  "h": 32,
+  "group": "prop",
+  "pivot": [
+   16,
+   31
+  ]
+ },
+ "camp_tarp": {
+  "x": 0,
+  "y": 288,
+  "w": 64,
+  "h": 64,
+  "group": "prop",
+  "pivot": [
+   32,
+   63
+  ],
+  "desc": "pass 3 new: camp rain tarp / lean-to over the small fire"
+ }
+}

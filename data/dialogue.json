@@ -1,0 +1,193 @@
+{
+  "intro1": {"speaker": "", "text_line": "intro.0", "next": "intro2"},
+  "intro2": {"speaker": "", "text_line": "intro.1", "next": "intro3"},
+  "intro3": {"speaker": "", "text_line": "intro.2", "next": "intro4"},
+  "intro4": {"speaker": "", "text_line": "intro.3", "next": "intro5"},
+  "intro5": {"speaker": "", "text_line": "intro.4", "next": "linnet_gate"},
+  "linnet_gate": {
+    "speaker": "Linnet Cairn",
+    "text_key": "opening",
+    "choices": [
+      {"label": "The road can remember two.", "do": ["trust_once:linnet:1:linnet_gate", "flag:gate_done"], "goto": ""},
+      {"label": "We'll see.", "do": ["flag:gate_done"], "goto": ""},
+      {"label": "Ask for a duel. Nobody is sent away.", "do": ["flag:gate_done", "duel_linnet"], "goto": ""}
+    ]
+  },
+  "linnet_town": {
+    "speaker": "Linnet Cairn",
+    "text_key": "opening",
+    "choices": [
+      {"label": "Ask for a duel. Nobody is sent away.", "do": ["duel_linnet"], "goto": ""},
+      {"label": "Leave Linnet at the gate.", "do": [], "goto": ""}
+    ]
+  },
+  "linnet_road": {
+    "speaker": "Linnet Cairn",
+    "text_fn": "linnet_road",
+    "choices": [
+      {"label": "Ask for a duel. Nobody is sent away.", "do": ["duel_linnet"], "goto": ""},
+      {"label": "Walk on.", "do": [], "goto": ""}
+    ]
+  },
+  "bresk": {
+    "speaker": "Auntie Bresk",
+    "text_line": "bresk",
+    "choices": [
+      {"label": "Who kept the gate-fire?", "do": [], "goto": "bresk_name"},
+      {"label": "Leave the gate.", "do": [], "goto": ""}
+    ]
+  },
+  "bresk_name": {
+    "speaker": "Auntie Bresk",
+    "text_line": "bresk_name",
+    "choices": [
+      {"label": "Remember the name Edrun.", "if": "not_edrun_known", "do": ["learn_edrun:bresk"], "goto": "bresk"},
+      {"label": "The name is already kept.", "if": "edrun_known", "do": [], "goto": "bresk"}
+    ]
+  },
+  "nim": {
+    "speaker": "Nim",
+    "text": "Nim dries leaves under the stall. The town's hands can learn a grind, or the sick can be sent to the party and no further. You trade in what you can carry.",
+    "choices": [
+      {"label": "Teach the town the making.", "if": "can_teach_town", "do": ["med:town"], "goto": ""},
+      {"label": "Not this watch.", "do": [], "goto": ""}
+    ]
+  },
+  "pell": {
+    "speaker": "Pell",
+    "text": "Pell trades from a stall of cloth and late roots. The town needs firewood. Need sets the price. Trust can move it one step.",
+    "choices": [
+      {"label": "Open the barter.", "do": ["barter"], "goto": ""},
+      {"label": "Take from the stall unseen.", "if": "has_rogue,not_flag_caught", "do": ["steal"], "goto": ""},
+      {"label": "Not today.", "do": [], "goto": ""}
+    ]
+  },
+  "ossa": {
+    "speaker": "Ossa",
+    "text": "Ossa has a drum and will not sing a working song alone. Help Heal Fix can carry a dose-line. It cannot end the plague. If the making is hoarded, the song cannot come out clean.",
+    "choices": [
+      {"label": "Ask for a second voice.", "if": "chorus_off", "do": ["chorus"], "goto": "ossa"},
+      {"label": "Sing Help Heal Fix. Carry it.", "do": ["song:help_heal_fix:carry"], "goto": "ossa"},
+      {"label": "Sing it to end the plague.", "do": ["song:help_heal_fix:cure"], "goto": "ossa"},
+      {"label": "Leave the fire.", "do": [], "goto": ""}
+    ]
+  },
+  "tavi": {
+    "speaker": "Tavi",
+    "text": "Tavi asks if the medicine is sweets. The making is not a thing to put in a child's hands and walk away.",
+    "choices": [
+      {"label": "No. Ask Nim. Not a child.", "if": "not_flag_tavi_told", "do": ["trust:tavi:1", "trust:bresk:1", "flag:tavi_told"], "goto": ""}
+    ]
+  },
+  "shrine": {
+    "speaker": "",
+    "text": "A carved tree. In the bowl, a fire no bigger than a hand. It is real. The page in a pack is not a spell until a voice reads it aloud.",
+    "choices": [
+      {"label": "Read the page aloud.", "if": "page_held", "do": ["page_read"], "goto": "shrine"},
+      {"label": "Write: read this in a town.", "if": "page_held,not_commented", "do": ["page_comment:open"], "goto": "shrine"},
+      {"label": "Write: do not read this in the square.", "if": "page_held,not_commented", "do": ["page_comment:sealed"], "goto": "shrine"},
+      {"label": "Warm your hands.", "do": [], "goto": ""}
+    ]
+  },
+  "sky": {
+    "speaker": "",
+    "text_line": "sky",
+    "choices": [
+      {"label": "Look down again.", "do": [], "goto": ""}
+    ]
+  },
+  "fire": {
+    "speaker": "",
+    "text_fn": "fire",
+    "choices": [
+      {"label": "Sing Help Heal Fix. Carry the line.", "do": ["song:help_heal_fix:carry"], "goto": "fire"},
+      {"label": "Sing it to end the plague.", "do": ["song:help_heal_fix:cure"], "goto": "fire"},
+      {"label": "Sit a watch under the canopy.", "if": "not_rested", "do": ["rest"], "goto": "fire"},
+      {"label": "Turn the season at this fire.", "do": ["season"], "goto": ""},
+      {"label": "Not yet.", "do": [], "goto": ""}
+    ]
+  },
+  "camp1": {"speaker": "Camp elder", "text_line": "camp_elder", "next": "camp2"},
+  "camp2": {"speaker": "Camp healer", "text_line": "camp_healer", "next": "camp3"},
+  "camp3": {
+    "speaker": "Camp elder",
+    "text_line": "camp_ask",
+    "next": "camp4"
+  },
+  "camp4": {
+    "speaker": "Camp healer",
+    "text_line": "camp_healer_ask",
+    "choices": [
+      {"label": "Teach the camp.", "if": "med_unset", "do": ["med:camp"], "goto": ""},
+      {"label": "Carry it on. Teach the town.", "if": "med_unset", "do": ["med:town_pending"], "goto": ""},
+      {"label": "Keep it within the party.", "if": "med_unset", "do": ["med:kept"], "goto": ""},
+      {"label": "The choice is already made.", "if": "med_set", "do": [], "goto": ""},
+      {"label": "Step back from the fire.", "do": [], "goto": ""}
+    ]
+  },
+  "camp_elder_after": {
+    "speaker": "Camp elder",
+    "text": "",
+    "choices": [
+      {"label": "Step back from the fire.", "do": [], "goto": ""}
+    ]
+  },
+  "pit": {
+    "speaker": "",
+    "text_fn": "pit",
+    "choices": [
+      {"label": "Leave the spoon where it is.", "do": ["flag:spoon"], "goto": ""}
+    ]
+  },
+  "cache": {
+    "speaker": "",
+    "text_fn": "cache",
+    "choices": [
+      {"label": "Restock it. One food, one firewood.", "if": "cache_not_kept", "do": ["cache_restock"], "goto": "cache"},
+      {"label": "Empty it honestly and mark it used.", "if": "cache_can_use", "do": ["cache_use"], "goto": "cache"},
+      {"label": "Open a Kept cache without breaking the marker.", "if": "cache_kept,has_rogue,not_flag_rogue_cache", "do": ["cache_rogue"], "goto": "cache"},
+      {"label": "Strip it. Leave it scarred.", "if": "cache_can_strip", "do": ["cache_strip"], "goto": "cache"},
+      {"label": "Leave the page in the cairn.", "if": "page_held", "do": ["page_cache"], "goto": "cache"},
+      {"label": "Take the page back.", "if": "page_cached", "do": ["page_take"], "goto": "cache"},
+      {"label": "Step away.", "do": [], "goto": ""}
+    ]
+  },
+  "sign": {
+    "speaker": "",
+    "text_fn": "sign",
+    "choices": [
+      {"label": "Take the name Edrun.", "do": ["learn_edrun:sign"], "goto": ""}
+    ]
+  },
+  "night": {
+    "speaker": "",
+    "text_fn": "night",
+    "choices": [
+      {"label": "Burn one firewood on this road.", "do": ["night_burn"], "goto": ""},
+      {"label": "Keep the wood. Cross in the open.", "do": ["night_hold"], "goto": ""}
+    ]
+  },
+  "bram": {
+    "speaker": "Bram",
+    "text": "Bram has blankets for Brindle Hollow and will not cross while Edrun stands in the road. If a window opens, Bram can be sent north through it. If you only run, Bram stays. Edrun will not be saved by either choice.",
+    "choices": [
+      {"label": "Stay behind us until there is a window.", "if": "not_flag_bram_met", "do": ["trust:bram:1", "flag:bram_met"], "goto": ""}
+    ]
+  },
+  "edrun": {
+    "speaker": "",
+    "text_fn": "edrun",
+    "choices": [
+      {"label": "Say the name Edrun.", "if": "edrun_known", "do": ["battle_window"], "goto": ""},
+      {"label": "Sing the name. Carry it. Do not try to restore them.", "if": "edrun_known", "do": ["song:a_name:carry", "battle_from_song"], "goto": ""},
+      {"label": "Sing for who they were.", "if": "edrun_known", "do": ["song:a_name:cure", "battle_from_song"], "goto": ""},
+      {"label": "Strike.", "do": ["battle_hostile"], "goto": ""},
+      {"label": "Leave the road.", "do": [], "goto": ""}
+    ]
+  },
+  "edrun_after": {
+    "speaker": "",
+    "text_line": "edrun_after",
+    "next": ""
+  }
+}

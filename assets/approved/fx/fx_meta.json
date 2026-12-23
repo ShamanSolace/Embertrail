@@ -1,0 +1,79 @@
+{
+ "fx_wet_brambles": {
+  "frame": [
+   64,
+   64
+  ],
+  "frames": 6,
+  "fps": 8,
+  "loop": false,
+  "rows": 1
+ },
+ "fx_ember_arrow": {
+  "frame": [
+   32,
+   32
+  ],
+  "rows": [
+   {
+    "name": "flight",
+    "row": 0,
+    "frames": 4,
+    "fps": 12,
+    "loop": true
+   },
+   {
+    "name": "hit",
+    "row": 1,
+    "frames": 2,
+    "fps": 10,
+    "loop": false
+   }
+  ]
+ },
+ "fx_aurora_ward": {
+  "frame": [
+   64,
+   64
+  ],
+  "frames": 6,
+  "fps": 4,
+  "loop": true,
+  "rows": 1
+ },
+ "fx_rain_overlay": {
+  "frame": [
+   64,
+   64
+  ],
+  "frames": 4,
+  "fps": 8,
+  "loop": true,
+  "rows": 1,
+  "tileable": true,
+  "layer": "overlay above world, below UI"
+ },
+ "fx_mist_overlay": {
+  "frame": [
+   64,
+   64
+  ],
+  "frames": 4,
+  "fps": 2,
+  "loop": true,
+  "rows": 1,
+  "tileable": true,
+  "layer": "overlay for overworld and town only, never over battle UI"
+ },
+ "fx_puddle_ripples": {
+  "frame": [
+   32,
+   32
+  ],
+  "frames": 4,
+  "fps": 6,
+  "loop": true,
+  "rows": 1,
+  "layer": "decal on puddle tiles"
+ }
+}

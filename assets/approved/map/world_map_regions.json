@@ -1,0 +1,635 @@
+{
+  "map_size": [
+    960,
+    540
+  ],
+  "viewport": [
+    480,
+    270
+  ],
+  "pan": "the map is 2x2 base viewports; pan it at integer scale, never shrink it",
+  "status": "approved",
+  "build_ready": true,
+  "approval": "Layout, reveal layers, region masks, marks and map metadata approved by Shaman Solace 6:21 PM MST Dec 16, 2026. All 20 region names approved (8 Ember Trail slice + 12 outer regions; outer names approved 6:23 PM MST Dec 16, 2026), draft_name: false on all 20. The 14 outer landmark names with draft_name: true stay DRAFT.",
+  "mask_convention": "opaque #d6dbe3 (the lightest palette colour; the palette has no pure white) = region, transparent = not region. Masks never overlap and together cover the whole inner map; seams are stippled.",
+  "states": [
+    "unexplored",
+    "glimpsed",
+    "visited"
+  ],
+  "frame": "frame pixels belong to no region; draw the frame in the style of the most-revealed region",
+  "climate": "mild temperate islands; winter is wet and grey (rain-dark forests, mud roads, swollen rivers, misty grey uplands).",
+  "shape_base": "Landmass shapes follow the real western Arctic islands of the Northwest Territories, zoomed in: the large western island (Banks Island), the narrow strait (Prince of Wales Strait), the western part of the eastern island with its two deep inlets (Victoria Island, Minto Inlet, Prince Albert Sound), the gulf to the south (Amundsen Gulf) and the strait to the north (M'Clure Strait). Shapes only: no real community is labelled and no real nation, ceremony or cultural imagery is drawn.",
+  "regions": [
+    {
+      "slug": "brindle_hollow",
+      "name": "Brindle Hollow",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_brindle_hollow.png",
+      "bbox": [
+        88,
+        316,
+        105,
+        143
+      ],
+      "pixels": 7656,
+      "default_state": "visited"
+    },
+    {
+      "slug": "graveyard",
+      "name": "Graveyard of Brindle Hollow",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_graveyard.png",
+      "bbox": [
+        14,
+        278,
+        151,
+        107
+      ],
+      "pixels": 10114,
+      "default_state": "unexplored"
+    },
+    {
+      "slug": "route_segment_1",
+      "name": "Ember Trail route, segment 1",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_route_segment_1.png",
+      "bbox": [
+        174,
+        324,
+        75,
+        103
+      ],
+      "pixels": 5077,
+      "default_state": "unexplored"
+    },
+    {
+      "slug": "ferry_crossing",
+      "name": "Ferry crossing on the slice river",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_ferry_crossing.png",
+      "bbox": [
+        232,
+        304,
+        61,
+        122
+      ],
+      "pixels": 4294,
+      "default_state": "unexplored"
+    },
+    {
+      "slug": "route_segment_2",
+      "name": "Ember Trail route, segment 2",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_route_segment_2.png",
+      "bbox": [
+        264,
+        300,
+        81,
+        111
+      ],
+      "pixels": 3441,
+      "default_state": "unexplored"
+    },
+    {
+      "slug": "route_segment_3",
+      "name": "Ember Trail route, segment 3",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_route_segment_3.png",
+      "bbox": [
+        268,
+        276,
+        107,
+        87
+      ],
+      "pixels": 3865,
+      "default_state": "unexplored"
+    },
+    {
+      "slug": "winter_camp",
+      "name": "Winter camp",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_winter_camp.png",
+      "bbox": [
+        284,
+        236,
+        125,
+        85
+      ],
+      "pixels": 5280,
+      "default_state": "unexplored"
+    },
+    {
+      "slug": "ghoul_site",
+      "name": "Ghoul site by the old cache marker",
+      "draft_name": false,
+      "kind": "slice",
+      "mask": "map/regions/region_ghoul_site.png",
+      "bbox": [
+        288,
+        358,
+        103,
+        105
+      ],
+      "pixels": 5016,
+      "default_state": "unexplored"
+    },
+    {
+      "slug": "rain_flats",
+      "name": "Greywater Levels",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_rain_flats.png",
+      "bbox": [
+        14,
+        104,
+        149,
+        197
+      ],
+      "pixels": 23286,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "river_valleys",
+      "name": "Tarnvale",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_river_valleys.png",
+      "bbox": [
+        142,
+        148,
+        171,
+        189
+      ],
+      "pixels": 21235,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "north_reach",
+      "name": "Heron Reach",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_north_reach.png",
+      "bbox": [
+        106,
+        14,
+        359,
+        185
+      ],
+      "pixels": 33809,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "misty_highlands",
+      "name": "The Veiled Fells",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_misty_highlands.png",
+      "bbox": [
+        264,
+        140,
+        189,
+        157
+      ],
+      "pixels": 14399,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "grey_cape",
+      "name": "Cape Quill",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_grey_cape.png",
+      "bbox": [
+        244,
+        300,
+        193,
+        202
+      ],
+      "pixels": 11951,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "east_headlands",
+      "name": "Kestrel Heads",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_east_headlands.png",
+      "bbox": [
+        500,
+        32,
+        446,
+        185
+      ],
+      "pixels": 50836,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "east_uplands",
+      "name": "The Fogmoors",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_east_uplands.png",
+      "bbox": [
+        464,
+        180,
+        482,
+        173
+      ],
+      "pixels": 60563,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "east_shores",
+      "name": "Hearthlee Shore",
+      "draft_name": false,
+      "kind": "outer",
+      "mask": "map/regions/region_east_shores.png",
+      "bbox": [
+        476,
+        308,
+        470,
+        192
+      ],
+      "pixels": 56096,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "northern_strait",
+      "name": "The Rubric Strait",
+      "draft_name": false,
+      "kind": "sea",
+      "mask": "map/regions/region_northern_strait.png",
+      "bbox": [
+        14,
+        14,
+        932,
+        103
+      ],
+      "pixels": 59898,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "narrow_strait",
+      "name": "Ferryman's Throat",
+      "draft_name": false,
+      "kind": "sea",
+      "mask": "map/regions/region_narrow_strait.png",
+      "bbox": [
+        400,
+        88,
+        117,
+        323
+      ],
+      "pixels": 21247,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "southern_gulf",
+      "name": "The Grey Gulf",
+      "draft_name": false,
+      "kind": "sea",
+      "mask": "map/regions/region_southern_gulf.png",
+      "bbox": [
+        14,
+        344,
+        917,
+        158
+      ],
+      "pixels": 49855,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026)."
+    },
+    {
+      "slug": "southern_open_sea",
+      "name": "The Unwritten Sea",
+      "draft_name": false,
+      "kind": "sea",
+      "mask": "map/regions/region_southern_open_sea.png",
+      "bbox": [
+        14,
+        486,
+        932,
+        40
+      ],
+      "pixels": 29266,
+      "default_state": "unexplored",
+      "note": "Approved name (Shaman Solace, 6:23 PM Dec 16, 2026). Far south edge: toward the uninhabitable equator, sailable only in summer, later in the game. Stays unexplored (black) by default until then."
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "brindle_hollow",
+      "name": "Brindle Hollow",
+      "draft_name": false,
+      "region": "brindle_hollow",
+      "pos": [
+        150,
+        372
+      ],
+      "mark": "brindle_hollow",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "graveyard",
+      "name": "Graveyard",
+      "draft_name": false,
+      "region": "graveyard",
+      "pos": [
+        112,
+        320
+      ],
+      "mark": "graveyard",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "ferry_crossing",
+      "name": "Ferry crossing",
+      "draft_name": false,
+      "region": "ferry_crossing",
+      "pos": [
+        262,
+        368
+      ],
+      "mark": "ferry_crossing",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "winter_camp",
+      "name": "Winter camp",
+      "draft_name": false,
+      "region": "winter_camp",
+      "pos": [
+        354,
+        290
+      ],
+      "mark": "winter_camp",
+      "edge_margin_px": 14.1
+    },
+    {
+      "id": "ghoul_site",
+      "name": "Ghoul site by the old cache marker",
+      "draft_name": false,
+      "region": "ghoul_site",
+      "pos": [
+        334,
+        406
+      ],
+      "mark": "ghoul_site",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "cairn_a",
+      "name": "Cairn (route segment 2)",
+      "draft_name": false,
+      "region": "route_segment_2",
+      "pos": [
+        300,
+        354
+      ],
+      "mark": "cairn",
+      "edge_margin_px": 10.8
+    },
+    {
+      "id": "cairn_b",
+      "name": "Cairn (route segment 3)",
+      "draft_name": false,
+      "region": "route_segment_3",
+      "pos": [
+        334,
+        324
+      ],
+      "mark": "cairn",
+      "edge_margin_px": 18.4
+    },
+    {
+      "id": "cache_1",
+      "name": "Trail cache (route segment 1)",
+      "draft_name": false,
+      "region": "route_segment_1",
+      "pos": [
+        214,
+        362
+      ],
+      "mark": "cache_found",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "cache_2",
+      "name": "Trail cache (route segment 2)",
+      "draft_name": false,
+      "region": "route_segment_2",
+      "pos": [
+        308,
+        376
+      ],
+      "mark": "cache_found",
+      "edge_margin_px": 12.6
+    },
+    {
+      "id": "cache_3",
+      "name": "Old cache by the ghoul site (scarred)",
+      "draft_name": false,
+      "region": "ghoul_site",
+      "pos": [
+        350,
+        414
+      ],
+      "mark": "cache_found",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "sunken_tarn",
+      "name": "Sunken tarn (DRAFT)",
+      "draft_name": true,
+      "region": "river_valleys",
+      "pos": [
+        263,
+        292
+      ],
+      "mark": "visited",
+      "edge_margin_px": 9.2
+    },
+    {
+      "id": "outpost_north_landing",
+      "name": "North landing outpost (DRAFT)",
+      "draft_name": true,
+      "region": "north_reach",
+      "pos": [
+        250,
+        100
+      ],
+      "mark": "visited",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "outpost_west_steading",
+      "name": "West steading (DRAFT)",
+      "draft_name": true,
+      "region": "rain_flats",
+      "pos": [
+        130,
+        194
+      ],
+      "mark": "visited",
+      "edge_margin_px": 15.2
+    },
+    {
+      "id": "strait_landing_west",
+      "name": "Strait landing (west shore) (DRAFT)",
+      "draft_name": true,
+      "region": "misty_highlands",
+      "pos": [
+        408,
+        262
+      ],
+      "mark": "visited",
+      "edge_margin_px": 11.7
+    },
+    {
+      "id": "strait_landing_east",
+      "name": "Strait landing (east shore) (DRAFT)",
+      "draft_name": true,
+      "region": "east_uplands",
+      "pos": [
+        500,
+        272
+      ],
+      "mark": "visited",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "strait_crossing",
+      "name": "Strait crossing (summer and fair-weather ferry lane) (DRAFT)",
+      "draft_name": true,
+      "region": "narrow_strait",
+      "pos": [
+        452,
+        266
+      ],
+      "mark": "ferry_crossing",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "outpost_inlet_head",
+      "name": "Inlet-head outpost (DRAFT)",
+      "draft_name": true,
+      "region": "east_uplands",
+      "pos": [
+        738,
+        224
+      ],
+      "mark": "visited",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "outpost_sound_steading",
+      "name": "Sound-shore steading (DRAFT)",
+      "draft_name": true,
+      "region": "east_shores",
+      "pos": [
+        640,
+        372
+      ],
+      "mark": "visited",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "outpost_north_headland",
+      "name": "North headland outpost (DRAFT)",
+      "draft_name": true,
+      "region": "east_headlands",
+      "pos": [
+        620,
+        122
+      ],
+      "mark": "visited",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "outpost_far_east",
+      "name": "Far east outpost (DRAFT)",
+      "draft_name": true,
+      "region": "east_uplands",
+      "pos": [
+        872,
+        264
+      ],
+      "mark": "visited",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "cairn_pass",
+      "name": "Highland pass cairn (DRAFT)",
+      "draft_name": true,
+      "region": "misty_highlands",
+      "pos": [
+        396,
+        252
+      ],
+      "mark": "cairn",
+      "edge_margin_px": 19.8
+    },
+    {
+      "id": "cairn_east",
+      "name": "Upland cairn on the eastern island (DRAFT)",
+      "draft_name": true,
+      "region": "east_uplands",
+      "pos": [
+        600,
+        250
+      ],
+      "mark": "cairn",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "cache_west",
+      "name": "Rain flats cache (DRAFT)",
+      "draft_name": true,
+      "region": "rain_flats",
+      "pos": [
+        118,
+        248
+      ],
+      "mark": "cache_found",
+      "edge_margin_px": 99.0
+    },
+    {
+      "id": "cache_east",
+      "name": "Sound-shore cache (DRAFT)",
+      "draft_name": true,
+      "region": "east_shores",
+      "pos": [
+        700,
+        372
+      ],
+      "mark": "cache_found",
+      "edge_margin_px": 99.0
+    }
+  ],
+  "sources": [
+    "lore/slice-drafts.md (approved by Shaman Solace): Brindle Hollow; the winter camp on the route; rival line \"Three segments to the camp\"; the ghoul stands \"by the old cache marker\"",
+    "npc-generator/data/settlements.json: brindle_hollow, a town of the Canopy Band (the only canon settlement for the Ember Trail)",
+    "style-guide.md section 8: canopy barter town, cairn with the spiral Earth Ancestor stone, trail caches kept and scarred, camp tent and small fire",
+    "Shaman Solace via EmberBot, Dec 16: approved with 4 fixes; add a river, a ferry crossing and a graveyard (5:47 PM); more massive and more complex (5:48 PM); terrain base on the western Arctic islands of the Northwest Territories (5:48 PM); mild temperate world with polarised poles and an uninhabitable equator crossed only in summer, later in the game (5:50 PM); winter is wet and grey (5:56 PM)",
+    "Lore classes ferryman.md and graveyard-keeper.md: crossings kept by ferrymen; ordinary caretakers of the dead",
+    "Outer region names proposed by Lore Keeper and approved by Shaman Solace 6:23 PM MST Dec 16, 2026 (indices 8-19). Outer landmark names remain DRAFT."
+  ]
+}

@@ -1,0 +1,904 @@
+{
+ "done": {
+  "body": [
+   "slight",
+   "lean",
+   "average",
+   "broad",
+   "sturdy",
+   "stooped",
+   "small",
+   "tall"
+  ],
+  "hair": [
+   "cropped",
+   "long_braid",
+   "tousled",
+   "shoulder_loose",
+   "two_braids",
+   "tied_back",
+   "curls",
+   "shaved",
+   "grey_bun",
+   "white_thin",
+   "short_beard",
+   "full_beard"
+  ],
+  "headwear": [
+   "wool_hood",
+   "fur_lined_hood",
+   "linen_kerchief",
+   "knit_cap",
+   "wide_brim_hat",
+   "leather_cap",
+   "wrapped_scarf",
+   "clergy_coif",
+   "child_knit"
+  ],
+  "outer_garment": [
+   "patched_cloak",
+   "plain_robe",
+   "long_coat",
+   "fur_trim_parka",
+   "quilted_jacket",
+   "leather_jerkin",
+   "apron_dress",
+   "travelling_cloak",
+   "shawl",
+   "layered_furs",
+   "oilskin",
+   "child_tunic"
+  ],
+  "accessory": [
+   "cord_belt",
+   "name_token",
+   "mittens",
+   "satchel",
+   "herb_pouch",
+   "key_ring",
+   "ink_horn",
+   "margin_notes",
+   "bell",
+   "mended_gloves",
+   "fire_eye_pin"
+  ],
+  "carried_item": [
+   "lantern",
+   "firewood_bundle",
+   "basket",
+   "staff",
+   "ledger",
+   "medicine_jar",
+   "herb_bundle",
+   "cache_marker",
+   "tinder_box",
+   "bow",
+   "snare_line",
+   "ferry_pole",
+   "net",
+   "page_fragment",
+   "axe",
+   "water_pail",
+   "bread_board",
+   "toy_carving",
+   "kindling"
+  ]
+ },
+ "head_offset_px": {
+  "average": 0,
+  "broad": 0,
+  "sturdy": 1,
+  "slight": 0,
+  "lean": -1,
+  "tall": -3,
+  "stooped": 2,
+  "small": 8
+ },
+ "frame": [
+  32,
+  48
+ ],
+ "sheet": [
+  128,
+  192
+ ],
+ "rows": [
+  "down",
+  "left",
+  "right",
+  "up"
+ ],
+ "frames": [
+  "stand",
+  "step_left",
+  "stand",
+  "step_right"
+ ],
+ "pivot": [
+  16,
+  46
+ ],
+ "drawable_options": 71,
+ "draw_order_render": [
+  "carried_item (behind_body_rows only)",
+  "body (+skin remap)",
+  "outer_garment",
+  "hair",
+  "headwear",
+  "accessory",
+  "carried_item"
+ ],
+ "z": {
+  "carried_item_behind": -10,
+  "body": 0,
+  "outer_garment": 10,
+  "hair": 20,
+  "headwear": 30,
+  "accessory": 40,
+  "carried_item": 50
+ },
+ "z_note": "appearance.json layers_order (body, skin, hair, headwear, outer_garment, accessory, carried_item, palette) is the generation order; draw in z order so hair falls over collars, hoods and caps sit over garment collars, and carried items stay in front. A carried_item row listed in behind_body_rows is drawn at z -10 (under the body) for that facing only; every other row at z 50.",
+ "hide_hair_when_headwear": [
+  "wool_hood",
+  "fur_lined_hood",
+  "clergy_coif"
+ ],
+ "avoid_pairs": {
+  "grey_bun": [
+   "knit_cap",
+   "child_knit",
+   "leather_cap",
+   "wide_brim_hat"
+  ]
+ },
+ "hands": "carried items leave the hand pixels transparent, so the body hand (or mittens/mended_gloves) sits on top as the grip.",
+ "body_fit_ops": {
+  "_rule": "hair, headwear, outer_garment and accessory sheets are drawn on body_average; apply the same per-cell op that made the body sheet (src/npc_parts.py body_transform; stooped = stoop op). Reference implementation: src/npc_parts_more.py fit_part().",
+  "average": [],
+  "stooped": [
+   "stoop: insert 2 empty rows at the top, delete rows 34-35"
+  ],
+  "broad": [
+   "widen: duplicate cols 15-16 (left half shifts 1 px left, right half 1 px right)"
+  ],
+  "sturdy": [
+   "widen",
+   "squat: insert 1 empty row at the top, delete row 38"
+  ],
+  "slight": [
+   "narrow: delete col 16, pad right"
+  ],
+  "lean": [
+   "narrow",
+   "stretch: delete row 0, duplicate row 37"
+  ],
+  "tall": [
+   "stretch",
+   "delete row 0, duplicate row 26",
+   "delete row 0, duplicate row 36"
+  ],
+  "small": [
+   "child: insert 8 empty rows at the top, delete rows 24-27 and 37-40",
+   "narrow"
+  ]
+ },
+ "carry_offset_px": {
+  "_rule": "carried_item sheets are drawn for body_average and moved as a whole (no squash) by [dx, dy] per body and facing row, so the hand grip lines up; clip anything below row 47.",
+  "slight": {
+   "down": [
+    -1,
+    0
+   ],
+   "left": [
+    -1,
+    0
+   ],
+   "right": [
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0
+   ]
+  },
+  "lean": {
+   "down": [
+    -1,
+    -1
+   ],
+   "left": [
+    -1,
+    -1
+   ],
+   "right": [
+    0,
+    -1
+   ],
+   "up": [
+    0,
+    -1
+   ]
+  },
+  "average": {
+   "down": [
+    0,
+    0
+   ],
+   "left": [
+    0,
+    0
+   ],
+   "right": [
+    0,
+    0
+   ],
+   "up": [
+    0,
+    0
+   ]
+  },
+  "broad": {
+   "down": [
+    1,
+    0
+   ],
+   "left": [
+    1,
+    0
+   ],
+   "right": [
+    -1,
+    0
+   ],
+   "up": [
+    -1,
+    0
+   ]
+  },
+  "sturdy": {
+   "down": [
+    1,
+    1
+   ],
+   "left": [
+    1,
+    1
+   ],
+   "right": [
+    -1,
+    1
+   ],
+   "up": [
+    -1,
+    1
+   ]
+  },
+  "stooped": {
+   "down": [
+    0,
+    2
+   ],
+   "left": [
+    0,
+    2
+   ],
+   "right": [
+    0,
+    2
+   ],
+   "up": [
+    0,
+    2
+   ]
+  },
+  "small": {
+   "down": [
+    -1,
+    4
+   ],
+   "left": [
+    -1,
+    4
+   ],
+   "right": [
+    0,
+    4
+   ],
+   "up": [
+    0,
+    4
+   ]
+  },
+  "tall": {
+   "down": [
+    0,
+    -2
+   ],
+   "left": [
+    0,
+    -2
+   ],
+   "right": [
+    0,
+    -2
+   ],
+   "up": [
+    0,
+    -2
+   ]
+  }
+ },
+ "parts": {
+  "body_slight": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_slight.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "body_lean": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_lean.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "body_average": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_average.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "body_broad": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_broad.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "body_sturdy": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_sturdy.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "body_stooped": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_stooped.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "body_small": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_small.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "body_tall": {
+   "layer": "body",
+   "file": "sprites/npc_parts/body_tall.png",
+   "z": 0,
+   "fit": "none",
+   "status": "existing"
+  },
+  "hair_cropped": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_cropped.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "status": "existing"
+  },
+  "hair_long_braid": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_long_braid.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "note": "hangs down the back in the up row; z 20 keeps it over outer_garment",
+   "status": "existing"
+  },
+  "hair_tousled": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_tousled.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "status": "existing"
+  },
+  "hair_shoulder_loose": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_shoulder_loose.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "note": "hangs down the back in the up row; z 20 keeps it over outer_garment",
+   "status": "existing"
+  },
+  "hair_two_braids": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_two_braids.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "note": "hangs down the back in the up row; z 20 keeps it over outer_garment",
+   "status": "approved"
+  },
+  "hair_tied_back": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_tied_back.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "note": "hangs down the back in the up row; z 20 keeps it over outer_garment",
+   "status": "approved"
+  },
+  "hair_curls": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_curls.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "hair_shaved": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_shaved.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "hair_grey_bun": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_grey_bun.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "avoid_with": [
+    "knit_cap",
+    "child_knit",
+    "leather_cap",
+    "wide_brim_hat"
+   ],
+   "status": "approved"
+  },
+  "hair_white_thin": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_white_thin.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "hair_short_beard": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_short_beard.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "hair_full_beard": {
+   "layer": "hair",
+   "file": "sprites/npc_parts/hair_full_beard.png",
+   "z": 20,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "headwear_wool_hood": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_wool_hood.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": true,
+   "status": "existing"
+  },
+  "headwear_fur_lined_hood": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_fur_lined_hood.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": true,
+   "status": "existing"
+  },
+  "headwear_linen_kerchief": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_linen_kerchief.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": false,
+   "status": "approved"
+  },
+  "headwear_knit_cap": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_knit_cap.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": false,
+   "status": "approved"
+  },
+  "headwear_wide_brim_hat": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_wide_brim_hat.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": false,
+   "status": "approved"
+  },
+  "headwear_leather_cap": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_leather_cap.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": false,
+   "status": "approved"
+  },
+  "headwear_wrapped_scarf": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_wrapped_scarf.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": false,
+   "status": "approved"
+  },
+  "headwear_clergy_coif": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_clergy_coif.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": true,
+   "status": "approved"
+  },
+  "headwear_child_knit": {
+   "layer": "headwear",
+   "file": "sprites/npc_parts/headwear_child_knit.png",
+   "z": 30,
+   "fit": "body_fit_ops",
+   "hides_hair": false,
+   "intended_bodies": [
+    "small"
+   ],
+   "status": "approved"
+  },
+  "outer_garment_patched_cloak": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_patched_cloak.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "existing"
+  },
+  "outer_garment_plain_robe": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_plain_robe.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "existing"
+  },
+  "outer_garment_long_coat": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_long_coat.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "existing"
+  },
+  "outer_garment_fur_trim_parka": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_fur_trim_parka.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_quilted_jacket": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_quilted_jacket.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_leather_jerkin": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_leather_jerkin.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_apron_dress": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_apron_dress.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_travelling_cloak": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_travelling_cloak.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_shawl": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_shawl.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_layered_furs": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_layered_furs.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_oilskin": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_oilskin.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "outer_garment_child_tunic": {
+   "layer": "outer_garment",
+   "file": "sprites/npc_parts/outer_garment_child_tunic.png",
+   "z": 10,
+   "fit": "body_fit_ops",
+   "intended_bodies": [
+    "small"
+   ],
+   "status": "approved"
+  },
+  "accessory_cord_belt": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_cord_belt.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_name_token": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_name_token.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_mittens": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_mittens.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_satchel": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_satchel.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_herb_pouch": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_herb_pouch.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_key_ring": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_key_ring.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_ink_horn": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_ink_horn.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_margin_notes": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_margin_notes.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_bell": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_bell.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_mended_gloves": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_mended_gloves.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "accessory_fire_eye_pin": {
+   "layer": "accessory",
+   "file": "sprites/npc_parts/accessory_fire_eye_pin.png",
+   "z": 40,
+   "fit": "body_fit_ops",
+   "status": "approved"
+  },
+  "carried_item_lantern": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_lantern.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_firewood_bundle": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_firewood_bundle.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [
+    "down",
+    "left",
+    "right"
+   ],
+   "status": "approved"
+  },
+  "carried_item_basket": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_basket.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_staff": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_staff.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [
+    "up"
+   ],
+   "status": "approved"
+  },
+  "carried_item_ledger": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_ledger.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_medicine_jar": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_medicine_jar.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_herb_bundle": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_herb_bundle.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_cache_marker": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_cache_marker.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_tinder_box": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_tinder_box.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_bow": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_bow.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [
+    "down",
+    "left",
+    "right"
+   ],
+   "status": "approved"
+  },
+  "carried_item_snare_line": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_snare_line.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_ferry_pole": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_ferry_pole.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [
+    "up"
+   ],
+   "status": "approved"
+  },
+  "carried_item_net": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_net.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [
+    "left",
+    "right"
+   ],
+   "status": "approved"
+  },
+  "carried_item_page_fragment": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_page_fragment.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_axe": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_axe.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_water_pail": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_water_pail.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "status": "approved"
+  },
+  "carried_item_bread_board": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_bread_board.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [
+    "up"
+   ],
+   "status": "approved"
+  },
+  "carried_item_toy_carving": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_toy_carving.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [],
+   "intended_bodies": [
+    "small"
+   ],
+   "status": "approved"
+  },
+  "carried_item_kindling": {
+   "layer": "carried_item",
+   "file": "sprites/npc_parts/carried_item_kindling.png",
+   "z": 50,
+   "fit": "carry_offset",
+   "behind_body_rows": [
+    "up"
+   ],
+   "status": "approved"
+  }
+ },
+ "status": "approved",
+ "build_ready": true,
+ "approval": "approved by Shaman Solace 7:52 AM MST Dec 17, 2026 (townsfolk parts rev 2: \"I accept all these changes\")",
+ "removed_canon": {
+  "carried_item_song_drum": "song_drum removed in v1.1 (Dec 17 2026) per the no-drums canon rule (no drums or ceremonial sounds anywhere)."
+ },
+ "version": "townsfolk_parts_v1.1"
+}

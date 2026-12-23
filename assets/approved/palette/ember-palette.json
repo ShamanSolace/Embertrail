@@ -1,0 +1,392 @@
+{
+  "name": "Ember Trail and Northlight shared palette",
+  "version": "2.1-pass2-vibrancy",
+  "count": 32,
+  "colors": [
+    {
+      "index": 0,
+      "ramp": "night/ink",
+      "name": "ink_night",
+      "hex": "#0b0f1a",
+      "rgb": [
+        11,
+        15,
+        26
+      ],
+      "use": "deepest night, UI outer shadow, battle backdrop edge"
+    },
+    {
+      "index": 1,
+      "ramp": "night/ink",
+      "name": "night_blue",
+      "hex": "#122543",
+      "rgb": [
+        18,
+        37,
+        67
+      ],
+      "use": "night sky and deep shadow (sampled: overall median-cut of primary refs, ~5%)"
+    },
+    {
+      "index": 2,
+      "ramp": "night/ink",
+      "name": "slate_shadow",
+      "hex": "#27415d",
+      "rgb": [
+        39,
+        65,
+        93
+      ],
+      "use": "puddle water body, deep wet shadow, dark cloth (pass 3 wet-grey role; sampled: primary refs median-cut)"
+    },
+    {
+      "index": 3,
+      "ramp": "snow/ice/slate",
+      "name": "slate_blue",
+      "hex": "#3b4d6b",
+      "rgb": [
+        59,
+        77,
+        107
+      ],
+      "use": "wet stone shadow, puddle edge, overcast blue-grey (pass 3 wet-grey role; sampled: primary refs)"
+    },
+    {
+      "index": 4,
+      "ramp": "snow/ice/slate",
+      "name": "slate_light",
+      "hex": "#5b6880",
+      "rgb": [
+        91,
+        104,
+        128
+      ],
+      "use": "wet slate, puddle rim, rain-dark stone (pass 3 wet-grey role; sampled: cache10/route02)"
+    },
+    {
+      "index": 5,
+      "ramp": "snow/ice/slate",
+      "name": "snow_grey",
+      "hex": "#7b8496",
+      "rgb": [
+        123,
+        132,
+        150
+      ],
+      "use": "mist and fog mid-tone, wet stone highlight, grey overcast (pass 3 role; name kept, no snow drawn)"
+    },
+    {
+      "index": 6,
+      "ramp": "snow/ice/slate",
+      "name": "snow_light",
+      "hex": "#a3adbf",
+      "rgb": [
+        163,
+        173,
+        191
+      ],
+      "use": "rain streaks, mist light, sky glints on puddles, pale stone, light rival cloth (pass 3 role; name kept, no snow drawn)"
+    },
+    {
+      "index": 7,
+      "ramp": "snow/ice/slate",
+      "name": "snow_white",
+      "hex": "#d6dbe3",
+      "rgb": [
+        214,
+        219,
+        227
+      ],
+      "use": "wet glints and drips, brightest mist, pale highlights; world map mask value (pass 3 role; name kept, no snow drawn)"
+    },
+    {
+      "index": 8,
+      "ramp": "spruce/earth",
+      "name": "spruce_black",
+      "hex": "#121a12",
+      "rgb": [
+        18,
+        26,
+        18
+      ],
+      "use": "spruce interior, deepest foliage (sampled: cache10 spruce)"
+    },
+    {
+      "index": 9,
+      "ramp": "spruce/earth",
+      "name": "spruce_dark",
+      "hex": "#1f2f1f",
+      "rgb": [
+        31,
+        47,
+        31
+      ],
+      "use": "spruce needles in shadow (sampled: town01/cache10 spruce)"
+    },
+    {
+      "index": 10,
+      "ramp": "spruce/earth",
+      "name": "spruce_mid",
+      "hex": "#42502f",
+      "rgb": [
+        66,
+        80,
+        47
+      ],
+      "use": "wet grass base, rain-dark spruce lit edge, moss on damp stone (pass 3 role; pass 2: warmed toward olive)"
+    },
+    {
+      "index": 11,
+      "ramp": "spruce/earth",
+      "name": "earth_dark",
+      "hex": "#352418",
+      "rgb": [
+        53,
+        36,
+        24
+      ],
+      "use": "dark earth, timber shadow (sampled: town01 ground)"
+    },
+    {
+      "index": 12,
+      "ramp": "spruce/earth",
+      "name": "earth_mid",
+      "hex": "#553820",
+      "rgb": [
+        85,
+        56,
+        32
+      ],
+      "use": "mud (main walkable floor), bark, timber (pass 3 role; sampled: town01/route02 ground)"
+    },
+    {
+      "index": 13,
+      "ramp": "spruce/earth",
+      "name": "timber_brown",
+      "hex": "#7a5230",
+      "rgb": [
+        122,
+        82,
+        48
+      ],
+      "use": "lit timber, leather, sacks (sampled: town01 ground lit)"
+    },
+    {
+      "index": 14,
+      "ramp": "spruce/earth",
+      "name": "madder",
+      "hex": "#8f4436",
+      "rgb": [
+        143,
+        68,
+        54
+      ],
+      "use": "faded madder: scarves, sashes, banners (appearance.json madder_red)"
+    },
+    {
+      "index": 15,
+      "ramp": "ember/firelight",
+      "name": "ember_deep",
+      "hex": "#8a3a1a",
+      "rgb": [
+        138,
+        58,
+        26
+      ],
+      "use": "fire base, coals, warm shadow"
+    },
+    {
+      "index": 16,
+      "ramp": "ember/firelight",
+      "name": "ember_orange",
+      "hex": "#c46f24",
+      "rgb": [
+        196,
+        111,
+        36
+      ],
+      "use": "flame body, lantern glow (sampled: cache10 fire)"
+    },
+    {
+      "index": 17,
+      "ramp": "ember/firelight",
+      "name": "flame_gold",
+      "hex": "#e8a23c",
+      "rgb": [
+        232,
+        162,
+        60
+      ],
+      "use": "flame core, lantern glass"
+    },
+    {
+      "index": 18,
+      "ramp": "ember/firelight",
+      "name": "flame_heart",
+      "hex": "#f6d68a",
+      "rgb": [
+        246,
+        214,
+        138
+      ],
+      "use": "hottest centre of a small fire; use sparingly"
+    },
+    {
+      "index": 19,
+      "ramp": "aurora",
+      "name": "aurora_deep",
+      "hex": "#34463a",
+      "rgb": [
+        52,
+        70,
+        58
+      ],
+      "use": "aurora base, dim sage-slate (pass 2: dimmed/warmed, battle and sky view only)"
+    },
+    {
+      "index": 20,
+      "ramp": "aurora",
+      "name": "aurora_teal",
+      "hex": "#4e5f45",
+      "rgb": [
+        78,
+        95,
+        69
+      ],
+      "use": "aurora mid, muted sage (pass 2: dimmed/warmed)"
+    },
+    {
+      "index": 21,
+      "ramp": "aurora",
+      "name": "aurora_green",
+      "hex": "#7a8455",
+      "rgb": [
+        122,
+        132,
+        85
+      ],
+      "use": "aurora green, muted yellow-sage (pass 2: never green-matrix)"
+    },
+    {
+      "index": 22,
+      "ramp": "aurora",
+      "name": "aurora_pale",
+      "hex": "#aeb184",
+      "rgb": [
+        174,
+        177,
+        132
+      ],
+      "use": "aurora brightest edge, pale sage; battle backdrop and sky view only, never on UI"
+    },
+    {
+      "index": 23,
+      "ramp": "aurora",
+      "name": "aurora_violet",
+      "hex": "#5b4378",
+      "rgb": [
+        91,
+        67,
+        120
+      ],
+      "use": "aurora violet, the slightly wrong crossing; also Static ink smudges"
+    },
+    {
+      "index": 24,
+      "ramp": "skin",
+      "name": "skin_deep",
+      "hex": "#4a3326",
+      "rgb": [
+        74,
+        51,
+        38
+      ],
+      "use": "dark skin (appearance.json 'dark')"
+    },
+    {
+      "index": 25,
+      "ramp": "skin",
+      "name": "skin_brown",
+      "hex": "#7a563c",
+      "rgb": [
+        122,
+        86,
+        60
+      ],
+      "use": "brown / deep brown skin (between appearance.json #8d6746 and #6b4a33)"
+    },
+    {
+      "index": 26,
+      "ramp": "skin",
+      "name": "skin_tan",
+      "hex": "#a87e58",
+      "rgb": [
+        168,
+        126,
+        88
+      ],
+      "use": "tan, light olive, ruddy skin (sampled: lineup faces mid)"
+    },
+    {
+      "index": 27,
+      "ramp": "skin",
+      "name": "skin_fair",
+      "hex": "#d2b08c",
+      "rgb": [
+        210,
+        176,
+        140
+      ],
+      "use": "fair and pale skin, skin highlight (between appearance.json #dcbf9f and #c9a882)"
+    },
+    {
+      "index": 28,
+      "ramp": "manuscript UI",
+      "name": "vellum_light",
+      "hex": "#e2c992",
+      "rgb": [
+        226,
+        201,
+        146
+      ],
+      "use": "vellum highlight, panel centre (pass 2: earthier)"
+    },
+    {
+      "index": 29,
+      "ramp": "manuscript UI",
+      "name": "parchment",
+      "hex": "#c49a5a",
+      "rgb": [
+        196,
+        154,
+        90
+      ],
+      "use": "parchment body (pass 2: earthier)"
+    },
+    {
+      "index": 30,
+      "ramp": "manuscript UI",
+      "name": "parchment_shadow",
+      "hex": "#946a36",
+      "rgb": [
+        148,
+        106,
+        54
+      ],
+      "use": "parchment edge shading, ruled lines (pass 2: earthier)"
+    },
+    {
+      "index": 31,
+      "ramp": "manuscript UI",
+      "name": "gilt",
+      "hex": "#c08f32",
+      "rgb": [
+        192,
+        143,
+        50
+      ],
+      "use": "gilt borders, knotwork, titles (pass 2: muted old gold)"
+    }
+  ],
+  "pass3_note": "Pass 3 wet-grey winter (approved by Shaman Solace 6:05 PM Dec 16, 2026): no snow or ice anywhere. All 32 hexes, indexes and names unchanged; only the written roles of some colours changed. Ramp labels kept for compatibility."
+}

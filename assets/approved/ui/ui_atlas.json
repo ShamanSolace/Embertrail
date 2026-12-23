@@ -1,0 +1,623 @@
+{
+ "buttons": {
+  "btn_attack_normal": {
+   "x": 0,
+   "y": 0,
+   "w": 54,
+   "h": 16
+  },
+  "btn_song_normal": {
+   "x": 56,
+   "y": 0,
+   "w": 54,
+   "h": 16
+  },
+  "btn_guard_normal": {
+   "x": 112,
+   "y": 0,
+   "w": 54,
+   "h": 16
+  },
+  "btn_item_normal": {
+   "x": 168,
+   "y": 0,
+   "w": 54,
+   "h": 16
+  },
+  "btn_log_normal": {
+   "x": 224,
+   "y": 2,
+   "w": 42,
+   "h": 12
+  },
+  "btn_target_normal": {
+   "x": 268,
+   "y": 2,
+   "w": 42,
+   "h": 12
+  },
+  "btn_focus_normal": {
+   "x": 312,
+   "y": 2,
+   "w": 42,
+   "h": 12
+  },
+  "btn_attack_pressed": {
+   "x": 0,
+   "y": 18,
+   "w": 54,
+   "h": 16
+  },
+  "btn_song_pressed": {
+   "x": 56,
+   "y": 18,
+   "w": 54,
+   "h": 16
+  },
+  "btn_guard_pressed": {
+   "x": 112,
+   "y": 18,
+   "w": 54,
+   "h": 16
+  },
+  "btn_item_pressed": {
+   "x": 168,
+   "y": 18,
+   "w": 54,
+   "h": 16
+  },
+  "btn_log_pressed": {
+   "x": 224,
+   "y": 20,
+   "w": 42,
+   "h": 12
+  },
+  "btn_target_pressed": {
+   "x": 268,
+   "y": 20,
+   "w": 42,
+   "h": 12
+  },
+  "btn_focus_pressed": {
+   "x": 312,
+   "y": 20,
+   "w": 42,
+   "h": 12
+  },
+  "btn_attack_selected": {
+   "x": 0,
+   "y": 36,
+   "w": 54,
+   "h": 16
+  },
+  "btn_song_selected": {
+   "x": 56,
+   "y": 36,
+   "w": 54,
+   "h": 16
+  },
+  "btn_guard_selected": {
+   "x": 112,
+   "y": 36,
+   "w": 54,
+   "h": 16
+  },
+  "btn_item_selected": {
+   "x": 168,
+   "y": 36,
+   "w": 54,
+   "h": 16
+  },
+  "btn_log_selected": {
+   "x": 224,
+   "y": 38,
+   "w": 42,
+   "h": 12
+  },
+  "btn_target_selected": {
+   "x": 268,
+   "y": 38,
+   "w": 42,
+   "h": 12
+  },
+  "btn_focus_selected": {
+   "x": 312,
+   "y": 38,
+   "w": 42,
+   "h": 12
+  }
+ },
+ "ui_battle_panel": {
+  "panel_9slice": [
+   0,
+   0,
+   48,
+   48
+  ],
+  "narration_9slice": [
+   48,
+   0,
+   48,
+   48
+  ],
+  "small_9slice": [
+   96,
+   0,
+   24,
+   24
+  ],
+  "tag_3slice": [
+   120,
+   0,
+   24,
+   13
+  ],
+  "pointer": [
+   120,
+   16,
+   8,
+   8
+  ],
+  "enemy_tag_ghoul_remnant": [
+   128,
+   0,
+   82,
+   13
+  ],
+  "conditions": [
+   208,
+   0,
+   48,
+   64
+  ],
+  "buttons_all_states": [
+   0,
+   64,
+   356,
+   54
+  ],
+  "condition_headers": [
+   0,
+   120,
+   146,
+   9
+  ]
+ },
+ "condition_strip": {
+  "file": "ui/ui_condition_strip.png",
+  "x": 0,
+  "y": 0,
+  "w": 92,
+  "h": 26,
+  "nine_slice_margins": [
+   4,
+   4,
+   4,
+   4
+  ],
+  "content_rect": {
+   "x": 2,
+   "y": 2,
+   "w": 88,
+   "h": 22
+  },
+  "icon_slots": [
+   {
+    "x": 2,
+    "y": 2,
+    "w": 22,
+    "h": 22,
+    "icon_offset": [
+     3,
+     3
+    ]
+   },
+   {
+    "x": 24,
+    "y": 2,
+    "w": 22,
+    "h": 22,
+    "icon_offset": [
+     3,
+     3
+    ]
+   },
+   {
+    "x": 46,
+    "y": 2,
+    "w": 22,
+    "h": 22,
+    "icon_offset": [
+     3,
+     3
+    ]
+   },
+   {
+    "x": 68,
+    "y": 2,
+    "w": 22,
+    "h": 22,
+    "icon_offset": [
+     3,
+     3
+    ]
+   }
+  ],
+  "slot_order": [
+   "stunned",
+   "shiver",
+   "strain",
+   "sigil"
+  ],
+  "note": "draw behind the 4-icon condition row; parchment #c49a5a fill, 1px ink_night border, vellum_light top/left and parchment_shadow bottom/right inner bevel"
+ },
+ "camp_buttons": {
+  "camp_btn_normal": {
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 22,
+   "body": {
+    "x": 4,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   }
+  },
+  "camp_btn_focused": {
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 22,
+   "body": {
+    "x": 36,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   }
+  },
+  "camp_btn_pressed": {
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 22,
+   "body": {
+    "x": 68,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   }
+  },
+  "file": "ui/ui_camp_buttons.png",
+  "sheet_size": [
+   96,
+   22
+  ],
+  "nine_slice_margins": [
+   8,
+   4,
+   8,
+   4
+  ],
+  "label": {
+   "normal": "ink_night",
+   "focused": "ink_night",
+   "pressed": "vellum_light",
+   "pressed_offset_y": 1
+  },
+  "note": "blank camp option button 9-slices (236x22 native body); 4 px gutter each side holds the focused corner brackets; draw the label with the game font"
+ },
+ "carry_packs": {
+  "pack_light": {
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "pack_steady": {
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "pack_heavy": {
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "pack_full": {
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "pack_overloaded": {
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "pack_stunned_strap": {
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 16
+  },
+  "file": "ui/ui_carry_packs.png",
+  "sheet_size": [
+   96,
+   16
+  ],
+  "frame_size": [
+   16,
+   16
+  ],
+  "order": [
+   "pack_light",
+   "pack_steady",
+   "pack_heavy",
+   "pack_full",
+   "pack_overloaded",
+   "pack_stunned_strap"
+  ],
+  "carry_word_map": {
+   "light": "pack_light",
+   "steady": "pack_steady",
+   "heavy": "pack_heavy",
+   "full": "pack_full",
+   "overloaded": "pack_overloaded"
+  },
+  "stunned_note": "pack_stunned_strap is drawn over/instead of the state icon when carry_penalty > 0, with \"You can carry less.\" under the name"
+ },
+ "textbox_chrome": {
+  "nameplate_npc": {
+   "x": 0,
+   "y": 0,
+   "w": 40,
+   "h": 15,
+   "nine_slice_margins": [
+    10,
+    4,
+    10,
+    4
+   ],
+   "content_margins": [
+    10,
+    3,
+    10,
+    3
+   ],
+   "text_colour": "ink_night",
+   "fill": "parchment",
+   "note": "scroll-ended / notched parchment plate, 15 px tall; stretch width only; ink_night text 7.40:1"
+  },
+  "nameplate_party": {
+   "x": 42,
+   "y": 0,
+   "w": 32,
+   "h": 15,
+   "nine_slice_margins": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "content_margins": [
+    5,
+    3,
+    5,
+    3
+   ],
+   "text_colour": "vellum_light",
+   "fill": "earth_dark",
+   "note": "square earth_dark plate, 15 px tall, ink_night border, gilt corner dots at (2,2) etc; vellum_light text 9.18:1"
+  },
+  "portrait_frame": {
+   "x": 76,
+   "y": 0,
+   "w": 66,
+   "h": 66,
+   "interior": {
+    "x": 78,
+    "y": 2,
+    "w": 64,
+    "h": 64
+   },
+   "note": "1px ink_night outer + 1px gilt inner border; 64x64 transparent interior for the portrait art"
+  },
+  "advance_chevron": {
+   "x": 0,
+   "y": 68,
+   "w": 7,
+   "h": 4,
+   "note": "earth_dark down chevron, bottom right of the text area (9.18:1 on vellum_light)"
+  },
+  "vol_pip_filled": {
+   "x": 10,
+   "y": 68,
+   "w": 6,
+   "h": 6,
+   "note": "solid ink_night square"
+  },
+  "vol_pip_empty": {
+   "x": 18,
+   "y": 68,
+   "w": 6,
+   "h": 6,
+   "note": "ink_night outline, vellum_light inside"
+  },
+  "arrow_left": {
+   "x": 27,
+   "y": 68,
+   "w": 5,
+   "h": 7
+  },
+  "arrow_right": {
+   "x": 34,
+   "y": 68,
+   "w": 5,
+   "h": 7
+  },
+  "file": "ui/ui_textbox_chrome.png",
+  "sheet_size": [
+   142,
+   75
+  ]
+ },
+ "bars_10seg": {
+  "bar_frame": {
+   "x": 0,
+   "y": 0,
+   "w": 51,
+   "h": 8,
+   "segments": 10,
+   "segment_slots": [
+    {
+     "x": 1,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 6,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 11,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 16,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 21,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 26,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 31,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 36,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 41,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    },
+    {
+     "x": 46,
+     "y": 1,
+     "w": 4,
+     "h": 6
+    }
+   ],
+   "note": "1px ink_night frame and dividers, parchment_shadow empty fill; draw segment fills into segment_slots left to right; no digits, no glow"
+  },
+  "bar_seg_empty": {
+   "x": 0,
+   "y": 9,
+   "w": 4,
+   "h": 6,
+   "colour": "parchment_shadow"
+  },
+  "bar_seg_food": {
+   "x": 5,
+   "y": 9,
+   "w": 4,
+   "h": 6,
+   "colour": "ember_orange"
+  },
+  "bar_seg_doses": {
+   "x": 10,
+   "y": 9,
+   "w": 4,
+   "h": 6,
+   "colour": "spruce_mid"
+  },
+  "bar_seg_wood": {
+   "x": 15,
+   "y": 9,
+   "w": 4,
+   "h": 6,
+   "colour": "timber_brown"
+  },
+  "bar_seg_level": {
+   "x": 20,
+   "y": 9,
+   "w": 4,
+   "h": 6,
+   "colour": "slate_blue"
+  },
+  "bar_food_full": {
+   "x": 0,
+   "y": 16,
+   "w": 51,
+   "h": 8,
+   "note": "reference: frame with all 10 segments filled"
+  },
+  "bar_doses_full": {
+   "x": 52,
+   "y": 16,
+   "w": 51,
+   "h": 8,
+   "note": "reference: frame with all 10 segments filled"
+  },
+  "bar_wood_full": {
+   "x": 104,
+   "y": 16,
+   "w": 51,
+   "h": 8,
+   "note": "reference: frame with all 10 segments filled"
+  },
+  "bar_level_full": {
+   "x": 156,
+   "y": 16,
+   "w": 51,
+   "h": 8,
+   "note": "reference: frame with all 10 segments filled"
+  },
+  "file": "ui/ui_bars_10seg.png",
+  "sheet_size": [
+   208,
+   24
+  ],
+  "bar_colours": {
+   "food": "ember_orange",
+   "doses": "spruce_mid",
+   "wood": "timber_brown",
+   "level": "slate_blue"
+  },
+  "rescale": "internal value 1-100 (or the stat max) -> filled segments = round(value / max * 10); never draw digits"
+ },
+ "textbox_carry_v1": {
+  "status": "approved",
+  "build_ready": true,
+  "approval": "approved by Shaman Solace 8:01 AM MST Dec 17, 2026 (text box & carry readout: fonts, pack icons, bar colours, ink/modulate swap)",
+  "atlas": "ui/ui_textbox_carry_atlas.json",
+  "wiring_notes": "ui/WIRING_NOTES_TEXTBOX_CARRY.md",
+  "held": "item 4 sprite frames A-E incl. ghoul defeat D held pending confirmation; not drawn"
+ }
+}

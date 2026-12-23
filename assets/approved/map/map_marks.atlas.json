@@ -1,0 +1,198 @@
+{
+  "frame": [
+    16,
+    16
+  ],
+  "pulse_frame": [
+    24,
+    24
+  ],
+  "pivot": "centre; place centred on the landmark pos",
+  "regions": {
+    "brindle_hollow": {
+      "x": 0,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Brindle Hollow: timber houses, wet slate roofs, madder door"
+    },
+    "winter_camp": {
+      "x": 16,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Winter camp: tent and a tiny real flame"
+    },
+    "cairn": {
+      "x": 32,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Cairn: stacked stones with the spiral Earth Ancestor stone"
+    },
+    "ghoul_site": {
+      "x": 48,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Ghoul site: slumped torn tent on a leaning ridgepole, cold hearth; sad, never monstrous"
+    },
+    "cache_found": {
+      "x": 64,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Found cache: open stone cache with bundles, gilt knot"
+    },
+    "cache_unfound": {
+      "x": 80,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Cache not yet found: closed and dim"
+    },
+    "mission_objective": {
+      "x": 96,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Mission objective: madder banner pin with a gilt knot"
+    },
+    "visited": {
+      "x": 112,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Visited: gilt seal with an ink tick"
+    },
+    "arrived": {
+      "x": 128,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Arrived / you are here: hooded walker in a madder cloak on a parchment disc"
+    },
+    "ferry_crossing": {
+      "x": 144,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Ferry crossing: timber ferry boat with pole, lantern with a tiny flame, water lines"
+    },
+    "graveyard": {
+      "x": 160,
+      "y": 0,
+      "w": 16,
+      "h": 16,
+      "pivot": [
+        8,
+        8
+      ],
+      "note": "Graveyard: low stone wall, upright stones, bare tree, keeper lantern; ordinary and cared for"
+    },
+    "mission_objective_pulse_0": {
+      "x": 0,
+      "y": 16,
+      "w": 24,
+      "h": 24,
+      "pivot": [
+        12,
+        12
+      ],
+      "anim": {
+        "name": "mission_objective_pulse",
+        "fps": 4,
+        "loop": true
+      },
+      "note": "objective with an inked ring pulse; frame 0 = plain objective"
+    },
+    "mission_objective_pulse_1": {
+      "x": 24,
+      "y": 16,
+      "w": 24,
+      "h": 24,
+      "pivot": [
+        12,
+        12
+      ],
+      "anim": {
+        "name": "mission_objective_pulse",
+        "fps": 4,
+        "loop": true
+      },
+      "note": "objective with an inked ring pulse; frame 0 = plain objective"
+    },
+    "mission_objective_pulse_2": {
+      "x": 48,
+      "y": 16,
+      "w": 24,
+      "h": 24,
+      "pivot": [
+        12,
+        12
+      ],
+      "anim": {
+        "name": "mission_objective_pulse",
+        "fps": 4,
+        "loop": true
+      },
+      "note": "objective with an inked ring pulse; frame 0 = plain objective"
+    },
+    "mission_objective_pulse_3": {
+      "x": 72,
+      "y": 16,
+      "w": 24,
+      "h": 24,
+      "pivot": [
+        12,
+        12
+      ],
+      "anim": {
+        "name": "mission_objective_pulse",
+        "fps": 4,
+        "loop": true
+      },
+      "note": "objective with an inked ring pulse; frame 0 = plain objective"
+    }
+  }
+}

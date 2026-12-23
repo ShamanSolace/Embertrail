@@ -1,0 +1,2882 @@
+{
+ "note": "Approved 2026-12-17 9:27 PM MT. Three branches, four tiers. One skill point from level 2 through level 20.",
+ "sp_from_level": 2,
+ "sp_through_level": 20,
+ "branches": {
+  "clergy": {
+   "A": "Liturgy",
+   "B": "Iron Stole",
+   "C": "Shepherd's Staff"
+  },
+  "wanderer": {
+   "A": "Long Staff",
+   "B": "Scout's Eye",
+   "C": "Pack and Hearth"
+  },
+  "prophet": {
+   "A": "Listening Horn",
+   "B": "Counter-Hear",
+   "C": "Echo Lance"
+  },
+  "hunter": {
+   "A": "Spear and Mark",
+   "B": "Vanguard Interpose",
+   "C": "Tracker and Field Dress"
+  },
+  "gatherer": {
+   "A": "Apothecary",
+   "B": "Herbal Blade",
+   "C": "Deep Basket"
+  },
+  "coder": {
+   "A": "Margin Comment",
+   "B": "Isolate Buffer",
+   "C": "Signal Probe"
+  },
+  "bard": {
+   "A": "Chorus Lead",
+   "B": "Ward",
+   "C": "Skald's Beat"
+  },
+  "prince": {
+   "A": "Hold the Line",
+   "B": "Staff of Office",
+   "C": "Public Word"
+  },
+  "shaman": {
+   "A": "Water and Cleanse",
+   "B": "Fire and Earth",
+   "C": "Shrine and Spirit"
+  },
+  "woven": {
+   "A": "Native Circuit",
+   "B": "Take the Write",
+   "C": "Kept Clarity"
+  },
+  "rogue": {
+   "A": "Knife and Shadow",
+   "B": "Slip Away",
+   "C": "Fine Picks"
+  },
+  "ferryman": {
+   "A": "River Pole",
+   "B": "Flood Ward",
+   "C": "Flood and Ebb"
+  },
+  "graveyard": {
+   "A": "Deep Ledger",
+   "B": "Iron Spade",
+   "C": "Earth and Marker"
+  }
+ },
+ "skills": [
+  {
+   "id": "cle_a1",
+   "class_id": "clergy",
+   "branch": "A",
+   "tier": 1,
+   "name": "Litany Deepened",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "A rite holds a lock more steadily. Leading a core song adds a song bonus, within the song cap."
+  },
+  {
+   "id": "cle_a2",
+   "class_id": "clergy",
+   "branch": "A",
+   "tier": 2,
+   "name": "Spoken Name Rite",
+   "sp_cost": 2,
+   "prereq": "cle_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A carried name steadies recognition. Once a fight, opening a recognition window restores a little health to the singer."
+  },
+  {
+   "id": "cle_a3",
+   "class_id": "clergy",
+   "branch": "A",
+   "tier": 3,
+   "name": "Resonant Choir",
+   "sp_cost": 3,
+   "prereq": "cle_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "An ally assisting the song adds a song bonus, within the song cap. A partial song also clears Strain from the singer."
+  },
+  {
+   "id": "cle_a4",
+   "class_id": "clergy",
+   "branch": "A",
+   "tier": 4,
+   "name": "Rite of the Spoken Name",
+   "sp_cost": 4,
+   "prereq": "cle_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, speak a remembered name. A ghoul window advances by one sentence, or a corrupted foe takes a heavy blow. The speaker takes Strain."
+  },
+  {
+   "id": "cle_b1",
+   "class_id": "clergy",
+   "branch": "B",
+   "tier": 1,
+   "name": "Staff Interdict",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, negate one Shiver on self or an adjacent ally."
+  },
+  {
+   "id": "cle_b2",
+   "class_id": "clergy",
+   "branch": "B",
+   "tier": 2,
+   "name": "Interdict Widened",
+   "sp_cost": 2,
+   "prereq": "cle_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Staff Interdict can also negate Strain and covers the target for a round."
+  },
+  {
+   "id": "cle_b3",
+   "class_id": "clergy",
+   "branch": "B",
+   "tier": 3,
+   "name": "Twice-Spoken Anchor",
+   "sp_cost": 3,
+   "prereq": "cle_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Spoken Anchor can be used twice a day and softens Static, Circuit, and ghoul harm for two rounds."
+  },
+  {
+   "id": "cle_b4",
+   "class_id": "clergy",
+   "branch": "B",
+   "tier": 4,
+   "name": "Sanctuary of the Stole",
+   "sp_cost": 4,
+   "prereq": "cle_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, for one round no ally falls to a third condition, and allies recover some health."
+  },
+  {
+   "id": "cle_c1",
+   "class_id": "clergy",
+   "branch": "C",
+   "tier": 1,
+   "name": "Iron-Shod Blow",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against a Shiver-held foe deal extra damage."
+  },
+  {
+   "id": "cle_c2",
+   "class_id": "clergy",
+   "branch": "C",
+   "tier": 2,
+   "name": "Light Vestments",
+   "sp_cost": 2,
+   "prereq": "cle_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 5,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry one more, and the vestments add health."
+  },
+  {
+   "id": "cle_c3",
+   "class_id": "clergy",
+   "branch": "C",
+   "tier": 3,
+   "name": "Staff Rebuke",
+   "sp_cost": 3,
+   "prereq": "cle_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 2,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "While guarding, a melee attacker takes a counter blow."
+  },
+  {
+   "id": "cle_c4",
+   "class_id": "clergy",
+   "branch": "C",
+   "tier": 4,
+   "name": "Keep the Flock",
+   "sp_cost": 4,
+   "prereq": "cle_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a camp, clear one Sigil from one traveller without a dose."
+  },
+  {
+   "id": "wan_a1",
+   "class_id": "wanderer",
+   "branch": "A",
+   "tier": 1,
+   "name": "Pole Vault-Redirect",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, redirect an enemy strike so it misses or hits another foe."
+  },
+  {
+   "id": "wan_a2",
+   "class_id": "wanderer",
+   "branch": "A",
+   "tier": 2,
+   "name": "Second Vault",
+   "sp_cost": 2,
+   "prereq": "wan_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "The redirect can be used twice a fight and writes Shiver on the redirected foe."
+  },
+  {
+   "id": "wan_a3",
+   "class_id": "wanderer",
+   "branch": "A",
+   "tier": 3,
+   "name": "Sweeping Reach",
+   "sp_cost": 3,
+   "prereq": "wan_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Press leaves the guard less open."
+  },
+  {
+   "id": "wan_a4",
+   "class_id": "wanderer",
+   "branch": "A",
+   "tier": 4,
+   "name": "Road-Hardened Riposte",
+   "sp_cost": 4,
+   "prereq": "wan_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "When the Wanderer avoids or redirects a blow, strike back once a round."
+  },
+  {
+   "id": "wan_b1",
+   "class_id": "wanderer",
+   "branch": "B",
+   "tier": 1,
+   "name": "Scout's Eye",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a scene, a route or scouting check is steadier. The party is harder to surprise."
+  },
+  {
+   "id": "wan_b2",
+   "class_id": "wanderer",
+   "branch": "B",
+   "tier": 2,
+   "name": "Open-Ground Memory",
+   "sp_cost": 2,
+   "prereq": "wan_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 1
+   },
+   "effect": "Open ground and the open road add a song bonus, within the song cap."
+  },
+  {
+   "id": "wan_b3",
+   "class_id": "wanderer",
+   "branch": "B",
+   "tier": 3,
+   "name": "First Step",
+   "sp_cost": 3,
+   "prereq": "wan_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "On the first round the Wanderer acts first and the opening strike hits harder."
+  },
+  {
+   "id": "wan_b4",
+   "class_id": "wanderer",
+   "branch": "B",
+   "tier": 4,
+   "name": "Always a Way Out",
+   "sp_cost": 4,
+   "prereq": "wan_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "While the Wanderer stands, a retreat does not fail and does not write retreat Strain."
+  },
+  {
+   "id": "wan_c1",
+   "class_id": "wanderer",
+   "branch": "C",
+   "tier": 1,
+   "name": "Trail-Hardened",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Forced-march Strain does not stick."
+  },
+  {
+   "id": "wan_c2",
+   "class_id": "wanderer",
+   "branch": "C",
+   "tier": 2,
+   "name": "Pack Master",
+   "sp_cost": 2,
+   "prereq": "wan_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry two more. A Stunned carry penalty is one lighter."
+  },
+  {
+   "id": "wan_c3",
+   "class_id": "wanderer",
+   "branch": "C",
+   "tier": 3,
+   "name": "Fold in the Ground",
+   "sp_cost": 3,
+   "prereq": "wan_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A night without fire still restores more health, and only the guide is marked."
+  },
+  {
+   "id": "wan_c4",
+   "class_id": "wanderer",
+   "branch": "C",
+   "tier": 4,
+   "name": "Mile-Eater",
+   "sp_cost": 4,
+   "prereq": "wan_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 5,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a day on the road, restore some health and clear Strain across the active party."
+  },
+  {
+   "id": "pro_a1",
+   "class_id": "prophet",
+   "branch": "A",
+   "tier": 1,
+   "name": "Archive Ear",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Once a scene, an archive or spirit reading is steadier. An aurora adds a song bonus, within the song cap."
+  },
+  {
+   "id": "pro_a2",
+   "class_id": "prophet",
+   "branch": "A",
+   "tier": 2,
+   "name": "Clear Head",
+   "sp_cost": 2,
+   "prereq": "pro_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A partial song clears the Prophet's Strain and restores a little health."
+  },
+  {
+   "id": "pro_a3",
+   "class_id": "prophet",
+   "branch": "A",
+   "tier": 3,
+   "name": "Weakness Read",
+   "sp_cost": 3,
+   "prereq": "pro_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Recognition songs gain a song bonus, within the song cap. An identified foe takes extra damage for two rounds."
+  },
+  {
+   "id": "pro_a4",
+   "class_id": "prophet",
+   "branch": "A",
+   "tier": 4,
+   "name": "Ear at the Shrine",
+   "sp_cost": 4,
+   "prereq": "pro_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, the next ally song is steadier and the next ally strike is a critical hit. The Prophet takes Strain."
+  },
+  {
+   "id": "pro_b1",
+   "class_id": "prophet",
+   "branch": "B",
+   "tier": 1,
+   "name": "Flare Reader",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Warns of the next surprise. The first round of a fight is better guarded."
+  },
+  {
+   "id": "pro_b2",
+   "class_id": "prophet",
+   "branch": "B",
+   "tier": 2,
+   "name": "Echo Shield",
+   "sp_cost": 2,
+   "prereq": "pro_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, stop one Shiver from archive speech on an adjacent ally."
+  },
+  {
+   "id": "pro_b3",
+   "class_id": "prophet",
+   "branch": "B",
+   "tier": 3,
+   "name": "Quiet Mind",
+   "sp_cost": 3,
+   "prereq": "pro_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "The Prophet's own Shiver ends with the round instead of the scene."
+  },
+  {
+   "id": "pro_b4",
+   "class_id": "prophet",
+   "branch": "B",
+   "tier": 4,
+   "name": "Shared Counter-Hear",
+   "sp_cost": 4,
+   "prereq": "pro_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, two allies are warned, guarded, and held against Shiver for a round."
+  },
+  {
+   "id": "pro_c1",
+   "class_id": "prophet",
+   "branch": "C",
+   "tier": 1,
+   "name": "Called Opening",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against foes that already acted this round deal extra damage."
+  },
+  {
+   "id": "pro_c2",
+   "class_id": "prophet",
+   "branch": "C",
+   "tier": 2,
+   "name": "Echo Lance",
+   "sp_cost": 2,
+   "prereq": "pro_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, name a weakness, strike harder, and allies hit that foe harder next round. The Prophet takes Strain."
+  },
+  {
+   "id": "pro_c3",
+   "class_id": "prophet",
+   "branch": "C",
+   "tier": 3,
+   "name": "Ambient Ear",
+   "sp_cost": 3,
+   "prereq": "pro_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a day, negate an ambush and take a free strike before the first round."
+  },
+  {
+   "id": "pro_c4",
+   "class_id": "prophet",
+   "branch": "C",
+   "tier": 4,
+   "name": "Double Interval",
+   "sp_cost": 4,
+   "prereq": "pro_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Echo Lance can be used twice a fight and writes Shiver on a foe that is not a ghoul."
+  },
+  {
+   "id": "hun_a1",
+   "class_id": "hunter",
+   "branch": "A",
+   "tier": 1,
+   "name": "Marked Strike",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against a marked target deal extra damage, and extra poise against a ghoul."
+  },
+  {
+   "id": "hun_a2",
+   "class_id": "hunter",
+   "branch": "A",
+   "tier": 2,
+   "name": "Long Mark",
+   "sp_cost": 2,
+   "prereq": "hun_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "The mark lasts two enemy turns and lowers the target's attack."
+  },
+  {
+   "id": "hun_a3",
+   "class_id": "hunter",
+   "branch": "A",
+   "tier": 3,
+   "name": "Heart-Spear",
+   "sp_cost": 3,
+   "prereq": "hun_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A critical strike comes a little more readily and writes Stunned."
+  },
+  {
+   "id": "hun_a4",
+   "class_id": "hunter",
+   "branch": "A",
+   "tier": 4,
+   "name": "Apex Takedown",
+   "sp_cost": 4,
+   "prereq": "hun_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a marked target takes a heavier blow. Against a ghoul, the hesitation lasts a full round."
+  },
+  {
+   "id": "hun_b1",
+   "class_id": "hunter",
+   "branch": "B",
+   "tier": 1,
+   "name": "Hard Interpose",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "When interposing, take Strain instead of the redirected Stunned or Shiver."
+  },
+  {
+   "id": "hun_b2",
+   "class_id": "hunter",
+   "branch": "B",
+   "tier": 2,
+   "name": "Spear Wall",
+   "sp_cost": 2,
+   "prereq": "hun_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Guarding answers a melee attacker with a counter blow."
+  },
+  {
+   "id": "hun_b3",
+   "class_id": "hunter",
+   "branch": "B",
+   "tier": 3,
+   "name": "Stance Breaker",
+   "sp_cost": 3,
+   "prereq": "hun_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Interposing marks the attacker."
+  },
+  {
+   "id": "hun_b4",
+   "class_id": "hunter",
+   "branch": "B",
+   "tier": 4,
+   "name": "Unbroken Line",
+   "sp_cost": 4,
+   "prereq": "hun_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, interpose for the whole party for a round and soften incoming harm."
+  },
+  {
+   "id": "hun_c1",
+   "class_id": "hunter",
+   "branch": "C",
+   "tier": 1,
+   "name": "Tracker Eye",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Tracking and wildlife checks are steadier. A song about the road or beasts gains a song bonus, within the song cap."
+  },
+  {
+   "id": "hun_c2",
+   "class_id": "hunter",
+   "branch": "C",
+   "tier": 2,
+   "name": "Field Dress",
+   "sp_cost": 2,
+   "prereq": "hun_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a day, a finished wildlife meeting yields one extra food."
+  },
+  {
+   "id": "hun_c3",
+   "class_id": "hunter",
+   "branch": "C",
+   "tier": 3,
+   "name": "Snares and Traps",
+   "sp_cost": 3,
+   "prereq": "hun_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A wildlands or wildlife fight starts with one foe already Stunned for the first round."
+  },
+  {
+   "id": "hun_c4",
+   "class_id": "hunter",
+   "branch": "C",
+   "tier": 4,
+   "name": "Master Stalker",
+   "sp_cost": 4,
+   "prereq": "hun_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Wildlife ambushes do not catch the party. Carry one more, and wildlife and Lost Ones meetings teach a little more."
+  },
+  {
+   "id": "gat_a1",
+   "class_id": "gatherer",
+   "branch": "A",
+   "tier": 1,
+   "name": "Calming Draught",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A mend dose restores more health and still clears Shiver, Stunned, or Strain."
+  },
+  {
+   "id": "gat_a2",
+   "class_id": "gatherer",
+   "branch": "A",
+   "tier": 2,
+   "name": "Stabilize",
+   "sp_cost": 2,
+   "prereq": "gat_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, an ally who would fall stays up, hurt but standing."
+  },
+  {
+   "id": "gat_a3",
+   "class_id": "gatherer",
+   "branch": "A",
+   "tier": 3,
+   "name": "Broad Poultice",
+   "sp_cost": 3,
+   "prereq": "gat_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A mend dose also restores a little health to the other active allies."
+  },
+  {
+   "id": "gat_a4",
+   "class_id": "gatherer",
+   "branch": "A",
+   "tier": 4,
+   "name": "Master Physick",
+   "sp_cost": 4,
+   "prereq": "gat_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A purge restores more health and clears one other condition."
+  },
+  {
+   "id": "gat_b1",
+   "class_id": "gatherer",
+   "branch": "B",
+   "tier": 1,
+   "name": "Herb Knife",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against a foe who already carries a condition deal extra damage."
+  },
+  {
+   "id": "gat_b2",
+   "class_id": "gatherer",
+   "branch": "B",
+   "tier": 2,
+   "name": "Bitter Salve",
+   "sp_cost": 2,
+   "prereq": "gat_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, the next strike writes Strain."
+  },
+  {
+   "id": "gat_b3",
+   "class_id": "gatherer",
+   "branch": "B",
+   "tier": 3,
+   "name": "Numbing Root",
+   "sp_cost": 3,
+   "prereq": "gat_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a strike writes Shiver for two rounds."
+  },
+  {
+   "id": "gat_b4",
+   "class_id": "gatherer",
+   "branch": "B",
+   "tier": 4,
+   "name": "Alchemical Surge",
+   "sp_cost": 4,
+   "prereq": "gat_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, spend a dose so an ally strikes and guards harder for two rounds."
+  },
+  {
+   "id": "gat_c1",
+   "class_id": "gatherer",
+   "branch": "C",
+   "tier": 1,
+   "name": "Herbwise",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Once a scene, foraging or medicine is steadier. A song at camp or in town gains a song bonus, within the song cap."
+  },
+  {
+   "id": "gat_c2",
+   "class_id": "gatherer",
+   "branch": "C",
+   "tier": 2,
+   "name": "Deep Basket",
+   "sp_cost": 2,
+   "prereq": "gat_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry two more."
+  },
+  {
+   "id": "gat_c3",
+   "class_id": "gatherer",
+   "branch": "C",
+   "tier": 3,
+   "name": "Sustained Cache",
+   "sp_cost": 3,
+   "prereq": "gat_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a day at camp, craft one dose if wood remains."
+  },
+  {
+   "id": "gat_c4",
+   "class_id": "gatherer",
+   "branch": "C",
+   "tier": 4,
+   "name": "Winter Provisioner",
+   "sp_cost": 4,
+   "prereq": "gat_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "The night meal costs one less food, and camp rest clears one Sigil on the Gatherer."
+  },
+  {
+   "id": "cod_a1",
+   "class_id": "coder",
+   "branch": "A",
+   "tier": 1,
+   "name": "Careful Prep",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Once a scene, a prepared check is steadier. A prepared song gains a song bonus, within the song cap."
+  },
+  {
+   "id": "cod_a2",
+   "class_id": "coder",
+   "branch": "A",
+   "tier": 2,
+   "name": "Margin Comment",
+   "sp_cost": 2,
+   "prereq": "cod_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Twice a day, an ally's next song gains a song bonus, within the song cap."
+  },
+  {
+   "id": "cod_a3",
+   "class_id": "coder",
+   "branch": "A",
+   "tier": 3,
+   "name": "Clean Annotation",
+   "sp_cost": 3,
+   "prereq": "cod_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A turn spent preparing makes the next turn hit harder and guard better, and clears Strain."
+  },
+  {
+   "id": "cod_a4",
+   "class_id": "coder",
+   "branch": "A",
+   "tier": 4,
+   "name": "Rewrite the Margin",
+   "sp_cost": 4,
+   "prereq": "cod_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a failed or partial ally song may be rolled again, keeping the better line. The Coder takes Strain."
+  },
+  {
+   "id": "cod_b1",
+   "class_id": "coder",
+   "branch": "B",
+   "tier": 1,
+   "name": "Steady Hands",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "The kit penalty on reaction checks is gone."
+  },
+  {
+   "id": "cod_b2",
+   "class_id": "coder",
+   "branch": "B",
+   "tier": 2,
+   "name": "Isolate and Cancel",
+   "sp_cost": 2,
+   "prereq": "cod_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "An incoming condition on an ally waits a round. If the ally acts first, it is cancelled."
+  },
+  {
+   "id": "cod_b3",
+   "class_id": "coder",
+   "branch": "B",
+   "tier": 3,
+   "name": "Patch Kit",
+   "sp_cost": 3,
+   "prereq": "cod_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a day, clear Strain or Shiver without a dose."
+  },
+  {
+   "id": "cod_b4",
+   "class_id": "coder",
+   "branch": "B",
+   "tier": 4,
+   "name": "Quarantine Frame",
+   "sp_cost": 4,
+   "prereq": "cod_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, a buffer absorbs the next hit on an ally and blocks its condition."
+  },
+  {
+   "id": "cod_c1",
+   "class_id": "coder",
+   "branch": "C",
+   "tier": 1,
+   "name": "Fault Line",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against Circuit-Touched or Revenant foes deal extra damage."
+  },
+  {
+   "id": "cod_c2",
+   "class_id": "coder",
+   "branch": "C",
+   "tier": 2,
+   "name": "Patched Cord",
+   "sp_cost": 2,
+   "prereq": "cod_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, break a foe's guard and write Shiver."
+  },
+  {
+   "id": "cod_c3",
+   "class_id": "coder",
+   "branch": "C",
+   "tier": 3,
+   "name": "Compiled Strike",
+   "sp_cost": 3,
+   "prereq": "cod_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "After Prepare or Guard, the next strike ignores the target's guard."
+  },
+  {
+   "id": "cod_c4",
+   "class_id": "coder",
+   "branch": "C",
+   "tier": 4,
+   "name": "Breakpoint",
+   "sp_cost": 4,
+   "prereq": "cod_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a heavy strike writes Stunned and Shiver on a foe that is not a ghoul, or hesitation on a ghoul."
+  },
+  {
+   "id": "bar_a1",
+   "class_id": "bard",
+   "branch": "A",
+   "tier": 1,
+   "name": "Practiced Counter",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Counter-lyric and chorus songs gain a song bonus, within the song cap."
+  },
+  {
+   "id": "bar_a2",
+   "class_id": "bard",
+   "branch": "A",
+   "tier": 2,
+   "name": "Open Air",
+   "sp_cost": 2,
+   "prereq": "bar_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Town voice recovers faster. Once a fight, a clean song lets allies strike harder for two rounds."
+  },
+  {
+   "id": "bar_a3",
+   "class_id": "bard",
+   "branch": "A",
+   "tier": 3,
+   "name": "Two Voices",
+   "sp_cost": 3,
+   "prereq": "bar_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "A chorus of two or more standing allies adds a song bonus, within the song cap. The alone penalty lifts while an ally guards."
+  },
+  {
+   "id": "bar_a4",
+   "class_id": "bard",
+   "branch": "A",
+   "tier": 4,
+   "name": "Anthem of the Square",
+   "sp_cost": 4,
+   "prereq": "bar_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, standing allies recover health, lose Strain, and strike harder for two rounds."
+  },
+  {
+   "id": "bar_b1",
+   "class_id": "bard",
+   "branch": "B",
+   "tier": 1,
+   "name": "Not Alone",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "The alone guard penalty is gone."
+  },
+  {
+   "id": "bar_b2",
+   "class_id": "bard",
+   "branch": "B",
+   "tier": 2,
+   "name": "Chorus Ward",
+   "sp_cost": 2,
+   "prereq": "bar_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Counter-lyric cancels Shiver for two allies instead of one."
+  },
+  {
+   "id": "bar_b3",
+   "class_id": "bard",
+   "branch": "B",
+   "tier": 3,
+   "name": "Steady Cadence",
+   "sp_cost": 3,
+   "prereq": "bar_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "While the Bard stands, allies take a little less harm from each hit."
+  },
+  {
+   "id": "bar_b4",
+   "class_id": "bard",
+   "branch": "B",
+   "tier": 4,
+   "name": "Unbroken Tempo",
+   "sp_cost": 4,
+   "prereq": "bar_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, negate one condition on every active ally at once."
+  },
+  {
+   "id": "bar_c1",
+   "class_id": "bard",
+   "branch": "C",
+   "tier": 1,
+   "name": "Beat-Strike",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A strike after singing deals extra damage."
+  },
+  {
+   "id": "bar_c2",
+   "class_id": "bard",
+   "branch": "C",
+   "tier": 2,
+   "name": "Light Strings",
+   "sp_cost": 2,
+   "prereq": "bar_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry one more."
+  },
+  {
+   "id": "bar_c3",
+   "class_id": "bard",
+   "branch": "C",
+   "tier": 3,
+   "name": "Dissonant Chord",
+   "sp_cost": 3,
+   "prereq": "bar_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a strike deals extra damage and writes Strain."
+  },
+  {
+   "id": "bar_c4",
+   "class_id": "bard",
+   "branch": "C",
+   "tier": 4,
+   "name": "Encore",
+   "sp_cost": 4,
+   "prereq": "bar_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a chosen ally strikes again at half strength after the Bard acts."
+  },
+  {
+   "id": "pri_a1",
+   "class_id": "prince",
+   "branch": "A",
+   "tier": 1,
+   "name": "Hold the Line",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Guard covers more, and the next single-target strike comes to the Prince."
+  },
+  {
+   "id": "pri_a2",
+   "class_id": "prince",
+   "branch": "A",
+   "tier": 2,
+   "name": "Hold the Line Twice",
+   "sp_cost": 2,
+   "prereq": "pri_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Hold the Line can be used twice a fight and restores a little health."
+  },
+  {
+   "id": "pri_a3",
+   "class_id": "prince",
+   "branch": "A",
+   "tier": 3,
+   "name": "Iron Mandate",
+   "sp_cost": 3,
+   "prereq": "pri_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "While above half health, incoming harm is reduced."
+  },
+  {
+   "id": "pri_a4",
+   "class_id": "prince",
+   "branch": "A",
+   "tier": 4,
+   "name": "Bulwark of the Square",
+   "sp_cost": 4,
+   "prereq": "pri_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 9,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, the party guards harder for two rounds and Shiver lifts from every ally."
+  },
+  {
+   "id": "pri_b1",
+   "class_id": "prince",
+   "branch": "B",
+   "tier": 1,
+   "name": "Weighted Blow",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes deal extra damage to a foe that attacked an ally last round."
+  },
+  {
+   "id": "pri_b2",
+   "class_id": "prince",
+   "branch": "B",
+   "tier": 2,
+   "name": "Called Focus",
+   "sp_cost": 2,
+   "prereq": "pri_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, an ally ignores Shiver for a round and strikes harder."
+  },
+  {
+   "id": "pri_b3",
+   "class_id": "prince",
+   "branch": "B",
+   "tier": 3,
+   "name": "Press the Claim",
+   "sp_cost": 3,
+   "prereq": "pri_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Press adds more attack and keeps the usual opening."
+  },
+  {
+   "id": "pri_b4",
+   "class_id": "prince",
+   "branch": "B",
+   "tier": 4,
+   "name": "Decree of Resolve",
+   "sp_cost": 4,
+   "prereq": "pri_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a heavy strike and a short rally for every standing ally."
+  },
+  {
+   "id": "pri_c1",
+   "class_id": "prince",
+   "branch": "C",
+   "tier": 1,
+   "name": "Recognized Word",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Once a scene, a gate, barter, or negotiation check is steadier. A song in town or at a crossing gains a song bonus, within the song cap."
+  },
+  {
+   "id": "pri_c2",
+   "class_id": "prince",
+   "branch": "C",
+   "tier": 2,
+   "name": "Held Responsibility",
+   "sp_cost": 2,
+   "prereq": "pri_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry one more. Route promises and town trust checks are steadier."
+  },
+  {
+   "id": "pri_c3",
+   "class_id": "prince",
+   "branch": "C",
+   "tier": 3,
+   "name": "Steward's Tithe",
+   "sp_cost": 3,
+   "prereq": "pri_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Larger trades ask a little less. Trust adds a song bonus, within the song cap."
+  },
+  {
+   "id": "pri_c4",
+   "class_id": "prince",
+   "branch": "C",
+   "tier": 4,
+   "name": "Voice of the People",
+   "sp_cost": 4,
+   "prereq": "pri_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a day in town or camp, restore a step of trust or shield the party for the next fight."
+  },
+  {
+   "id": "sha_a1",
+   "class_id": "shaman",
+   "branch": "A",
+   "tier": 1,
+   "name": "Clean Water",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a day, or once a fight at a river, clear Strain from an ally and restore some health."
+  },
+  {
+   "id": "sha_a2",
+   "class_id": "shaman",
+   "branch": "A",
+   "tier": 2,
+   "name": "Practiced Resistance",
+   "sp_cost": 2,
+   "prereq": "sha_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Ignore the first Shiver from an aurora flare each scene."
+  },
+  {
+   "id": "sha_a3",
+   "class_id": "shaman",
+   "branch": "A",
+   "tier": 3,
+   "name": "Wash the Static",
+   "sp_cost": 3,
+   "prereq": "sha_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Clean Water also clears Shiver and restores more health."
+  },
+  {
+   "id": "sha_a4",
+   "class_id": "shaman",
+   "branch": "A",
+   "tier": 4,
+   "name": "Spring of Renewal",
+   "sp_cost": 4,
+   "prereq": "sha_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a day, a water rite at camp clears one Sigil from every traveller without a dose."
+  },
+  {
+   "id": "sha_b1",
+   "class_id": "shaman",
+   "branch": "B",
+   "tier": 1,
+   "name": "Ember Strike",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against Lost Ones and Grafted Mutants deal extra damage."
+  },
+  {
+   "id": "sha_b2",
+   "class_id": "shaman",
+   "branch": "B",
+   "tier": 2,
+   "name": "Stone Footing",
+   "sp_cost": 2,
+   "prereq": "sha_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "While guarding, the Shaman cannot be moved and does not take the heavier stun."
+  },
+  {
+   "id": "sha_b3",
+   "class_id": "shaman",
+   "branch": "B",
+   "tier": 3,
+   "name": "Hearth-Flame",
+   "sp_cost": 3,
+   "prereq": "sha_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a heavier strike that also clears Shiver from the Shaman."
+  },
+  {
+   "id": "sha_b4",
+   "class_id": "shaman",
+   "branch": "B",
+   "tier": 4,
+   "name": "Sacred Fire",
+   "sp_cost": 4,
+   "prereq": "sha_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a heavy strike on one foe, or a lighter strike on every foe, and allies hit harder next round. The Shaman takes Strain."
+  },
+  {
+   "id": "sha_c1",
+   "class_id": "shaman",
+   "branch": "C",
+   "tier": 1,
+   "name": "Steady Practice",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Shrine attunement is steadier. An elemental or shrine song gains a song bonus, within the song cap."
+  },
+  {
+   "id": "sha_c2",
+   "class_id": "shaman",
+   "branch": "C",
+   "tier": 2,
+   "name": "Light Bundle",
+   "sp_cost": 2,
+   "prereq": "sha_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "The offering bundle weighs nothing. Once a day, teach an ally so the next bond or song check is steadier."
+  },
+  {
+   "id": "sha_c3",
+   "class_id": "shaman",
+   "branch": "C",
+   "tier": 3,
+   "name": "Spirit Anchor",
+   "sp_cost": 3,
+   "prereq": "sha_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "While un-Sigiled, a song gains a song bonus, within the song cap."
+  },
+  {
+   "id": "sha_c4",
+   "class_id": "shaman",
+   "branch": "C",
+   "tier": 4,
+   "name": "Walk Both Trails",
+   "sp_cost": 4,
+   "prereq": "sha_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, for two rounds the party takes fewer new conditions."
+  },
+  {
+   "id": "wov_a1",
+   "class_id": "woven",
+   "branch": "A",
+   "tier": 1,
+   "name": "Native Circuit",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a scene, a Circuit check is steadier."
+  },
+  {
+   "id": "wov_a2",
+   "class_id": "woven",
+   "branch": "A",
+   "tier": 2,
+   "name": "Fixed Interface",
+   "sp_cost": 2,
+   "prereq": "wov_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes ignore part of a foe's guard."
+  },
+  {
+   "id": "wov_a3",
+   "class_id": "woven",
+   "branch": "A",
+   "tier": 3,
+   "name": "Overclock Pulse",
+   "sp_cost": 3,
+   "prereq": "wov_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, take Strain to strike harder and write Stunned on a foe that is not a ghoul."
+  },
+  {
+   "id": "wov_a4",
+   "class_id": "woven",
+   "branch": "A",
+   "tier": 4,
+   "name": "Finish the Line",
+   "sp_cost": 4,
+   "prereq": "wov_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against a badly hurt foe deal extra damage. Once a fight, jam a ghoul or Circuit link so it hesitates. The cost is a Sigil or Strain."
+  },
+  {
+   "id": "wov_b1",
+   "class_id": "woven",
+   "branch": "B",
+   "tier": 1,
+   "name": "Archive Buffer",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Ignore the first Shiver from archive speech each scene."
+  },
+  {
+   "id": "wov_b2",
+   "class_id": "woven",
+   "branch": "B",
+   "tier": 2,
+   "name": "Take the Write",
+   "sp_cost": 2,
+   "prereq": "wov_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, absorb a condition or half a hit aimed at a human ally."
+  },
+  {
+   "id": "wov_b3",
+   "class_id": "woven",
+   "branch": "B",
+   "tier": 3,
+   "name": "Take the Write Twice",
+   "sp_cost": 3,
+   "prereq": "wov_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Take the Write can be used twice a fight. The second use costs Strain."
+  },
+  {
+   "id": "wov_b4",
+   "class_id": "woven",
+   "branch": "B",
+   "tier": 4,
+   "name": "Grounded Chassis",
+   "sp_cost": 4,
+   "prereq": "wov_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Sigil extra harm is lighter, and a held Sigil adds guard."
+  },
+  {
+   "id": "wov_c1",
+   "class_id": "woven",
+   "branch": "C",
+   "tier": 1,
+   "name": "Kept Clarity",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Once a day, a minor Circuit use costs no clarity. A shared-Circuit song gains a song bonus, within the song cap."
+  },
+  {
+   "id": "wov_c2",
+   "class_id": "woven",
+   "branch": "C",
+   "tier": 2,
+   "name": "Light Frame",
+   "sp_cost": 2,
+   "prereq": "wov_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry one more. Escape checks are steadier."
+  },
+  {
+   "id": "wov_c3",
+   "class_id": "woven",
+   "branch": "C",
+   "tier": 3,
+   "name": "Signal Siphon",
+   "sp_cost": 3,
+   "prereq": "wov_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "An aurora adds a song bonus, within the song cap. A landed strike restores a little health."
+  },
+  {
+   "id": "wov_c4",
+   "class_id": "woven",
+   "branch": "C",
+   "tier": 4,
+   "name": "Clean Extraction",
+   "sp_cost": 4,
+   "prereq": "wov_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, draw one condition out of a foe or an ally and turn it into a harder next strike."
+  },
+  {
+   "id": "rog_a1",
+   "class_id": "rogue",
+   "branch": "A",
+   "tier": 1,
+   "name": "Quick Cut",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against an unhurt foe deal extra damage."
+  },
+  {
+   "id": "rog_a2",
+   "class_id": "rogue",
+   "branch": "A",
+   "tier": 2,
+   "name": "Hamstring",
+   "sp_cost": 2,
+   "prereq": "rog_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a strike writes Stunned."
+  },
+  {
+   "id": "rog_a3",
+   "class_id": "rogue",
+   "branch": "A",
+   "tier": 3,
+   "name": "Low Blow",
+   "sp_cost": 3,
+   "prereq": "rog_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "A critical strike comes a little more readily."
+  },
+  {
+   "id": "rog_a4",
+   "class_id": "rogue",
+   "branch": "A",
+   "tier": 4,
+   "name": "Shadow Finisher",
+   "sp_cost": 4,
+   "prereq": "rog_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a conditioned foe takes a heavier blow."
+  },
+  {
+   "id": "rog_b1",
+   "class_id": "rogue",
+   "branch": "B",
+   "tier": 1,
+   "name": "Slip Away",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Ignore one Shiver each fight."
+  },
+  {
+   "id": "rog_b2",
+   "class_id": "rogue",
+   "branch": "B",
+   "tier": 2,
+   "name": "Duck",
+   "sp_cost": 2,
+   "prereq": "rog_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Escape checks are steadier, and the first round is better guarded."
+  },
+  {
+   "id": "rog_b3",
+   "class_id": "rogue",
+   "branch": "B",
+   "tier": 3,
+   "name": "Smoke Step",
+   "sp_cost": 3,
+   "prereq": "rog_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, negate one incoming strike."
+  },
+  {
+   "id": "rog_b4",
+   "class_id": "rogue",
+   "branch": "B",
+   "tier": 4,
+   "name": "Untouchable",
+   "sp_cost": 4,
+   "prereq": "rog_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Guard also clears Strain and lets the Rogue act first next round."
+  },
+  {
+   "id": "rog_c1",
+   "class_id": "rogue",
+   "branch": "C",
+   "tier": 1,
+   "name": "Fine Picks",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "A partial lock or cache check still opens it. A rumor or town song gains a song bonus, within the song cap."
+  },
+  {
+   "id": "rog_c2",
+   "class_id": "rogue",
+   "branch": "C",
+   "tier": 2,
+   "name": "Light Fingers",
+   "sp_cost": 2,
+   "prereq": "rog_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry one more. Barter and rumor checks are steadier."
+  },
+  {
+   "id": "rog_c3",
+   "class_id": "rogue",
+   "branch": "C",
+   "tier": 3,
+   "name": "Cache Raider",
+   "sp_cost": 3,
+   "prereq": "rog_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Opening or stripping a cache yields one extra item."
+  },
+  {
+   "id": "rog_c4",
+   "class_id": "rogue",
+   "branch": "C",
+   "tier": 4,
+   "name": "Master Fence",
+   "sp_cost": 4,
+   "prereq": "rog_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "A town song gains a song bonus, within the song cap. Once a day in town, gain a dose or a ration."
+  },
+  {
+   "id": "fer_a1",
+   "class_id": "ferryman",
+   "branch": "A",
+   "tier": 1,
+   "name": "Pole Reach",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against a foe that pressed deal extra damage."
+  },
+  {
+   "id": "fer_a2",
+   "class_id": "ferryman",
+   "branch": "A",
+   "tier": 2,
+   "name": "Current Push",
+   "sp_cost": 2,
+   "prereq": "fer_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a strike writes Stunned and breaks a guard."
+  },
+  {
+   "id": "fer_a3",
+   "class_id": "ferryman",
+   "branch": "A",
+   "tier": 3,
+   "name": "Heavy Oar",
+   "sp_cost": 3,
+   "prereq": "fer_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against a Stunned foe deal extra damage."
+  },
+  {
+   "id": "fer_a4",
+   "class_id": "ferryman",
+   "branch": "A",
+   "tier": 4,
+   "name": "Tidebreaker",
+   "sp_cost": 4,
+   "prereq": "fer_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a heavy strike and the foe's next attack is weaker."
+  },
+  {
+   "id": "fer_b1",
+   "class_id": "ferryman",
+   "branch": "B",
+   "tier": 1,
+   "name": "Steady Footing",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Ignore the first Stunned from rain, flood, or terrain each scene."
+  },
+  {
+   "id": "fer_b2",
+   "class_id": "ferryman",
+   "branch": "B",
+   "tier": 2,
+   "name": "Pole Guard",
+   "sp_cost": 2,
+   "prereq": "fer_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, an adjacent ally ignores Shiver."
+  },
+  {
+   "id": "fer_b3",
+   "class_id": "ferryman",
+   "branch": "B",
+   "tier": 3,
+   "name": "Rain-Proof Cloak",
+   "sp_cost": 3,
+   "prereq": "fer_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Rain and flooded crossings add guard."
+  },
+  {
+   "id": "fer_b4",
+   "class_id": "ferryman",
+   "branch": "B",
+   "tier": 4,
+   "name": "Hold the Crossing",
+   "sp_cost": 4,
+   "prereq": "fer_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 10,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, the party guards harder and cannot be Stunned for two rounds."
+  },
+  {
+   "id": "fer_c1",
+   "class_id": "ferryman",
+   "branch": "C",
+   "tier": 1,
+   "name": "River Sense",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Once a scene, a crossing check is steadier. A song near water gains a song bonus, within the song cap."
+  },
+  {
+   "id": "fer_c2",
+   "class_id": "ferryman",
+   "branch": "C",
+   "tier": 2,
+   "name": "Flood Reader",
+   "sp_cost": 2,
+   "prereq": "fer_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Weather and season-turn checks inland are steadier too."
+  },
+  {
+   "id": "fer_c3",
+   "class_id": "ferryman",
+   "branch": "C",
+   "tier": 3,
+   "name": "Boat Hold",
+   "sp_cost": 3,
+   "prereq": "fer_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Stow a heavier load at the water, and carry one more inland."
+  },
+  {
+   "id": "fer_c4",
+   "class_id": "ferryman",
+   "branch": "C",
+   "tier": 4,
+   "name": "Safe Passage",
+   "sp_cost": 4,
+   "prereq": "fer_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "A crossing song gains a song bonus, within the song cap. A ferry crossing clears one extra season tick."
+  },
+  {
+   "id": "gra_a1",
+   "class_id": "graveyard",
+   "branch": "A",
+   "tier": 1,
+   "name": "Deep Ledger",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "Once a scene, a window check with a recovered former name is steadier. A recognition song gains a song bonus, within the song cap."
+  },
+  {
+   "id": "gra_a2",
+   "class_id": "graveyard",
+   "branch": "A",
+   "tier": 2,
+   "name": "Marker Craft",
+   "sp_cost": 2,
+   "prereq": "gra_a1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Mend the Marker twice a day. A clean song restores a little health to the singer."
+  },
+  {
+   "id": "gra_a3",
+   "class_id": "graveyard",
+   "branch": "A",
+   "tier": 3,
+   "name": "Quiet Earth",
+   "sp_cost": 3,
+   "prereq": "gra_a2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 6,
+    "def": 0,
+    "song": 1
+   },
+   "effect": "A song against a ghoul or revenant gains a song bonus, within the song cap."
+  },
+  {
+   "id": "gra_a4",
+   "class_id": "graveyard",
+   "branch": "A",
+   "tier": 4,
+   "name": "Name Unforgotten",
+   "sp_cost": 4,
+   "prereq": "gra_a3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, guarantee one more sentence on a ghoul window, or strike a revenant harder."
+  },
+  {
+   "id": "gra_b1",
+   "class_id": "graveyard",
+   "branch": "B",
+   "tier": 1,
+   "name": "Grave Calm",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 0,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Ignore the first Shiver from archive speech each scene."
+  },
+  {
+   "id": "gra_b2",
+   "class_id": "graveyard",
+   "branch": "B",
+   "tier": 2,
+   "name": "Spade Guard",
+   "sp_cost": 2,
+   "prereq": "gra_b1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, an adjacent ally ignores Stunned."
+  },
+  {
+   "id": "gra_b3",
+   "class_id": "graveyard",
+   "branch": "B",
+   "tier": 3,
+   "name": "Stoic Vigil",
+   "sp_cost": 3,
+   "prereq": "gra_b2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 8,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Guard harder while an ally is below half health."
+  },
+  {
+   "id": "gra_b4",
+   "class_id": "graveyard",
+   "branch": "B",
+   "tier": 4,
+   "name": "Last Watch",
+   "sp_cost": 4,
+   "prereq": "gra_b3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 0,
+    "hp": 9,
+    "def": 1,
+    "song": 0
+   },
+   "effect": "Once a fight, endure a finishing blow at one health and clear Shiver and Strain."
+  },
+  {
+   "id": "gra_c1",
+   "class_id": "graveyard",
+   "branch": "C",
+   "tier": 1,
+   "name": "Heavy Spade",
+   "sp_cost": 1,
+   "prereq": null,
+   "min_level": 1,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Strikes against revenants and Lost Ones deal extra damage."
+  },
+  {
+   "id": "gra_c2",
+   "class_id": "graveyard",
+   "branch": "C",
+   "tier": 2,
+   "name": "Short Spade",
+   "sp_cost": 2,
+   "prereq": "gra_c1",
+   "min_level": 5,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Carry one more."
+  },
+  {
+   "id": "gra_c3",
+   "class_id": "graveyard",
+   "branch": "C",
+   "tier": 3,
+   "name": "Turn the Soil",
+   "sp_cost": 3,
+   "prereq": "gra_c2",
+   "min_level": 10,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Once a fight, a strike writes Shiver."
+  },
+  {
+   "id": "gra_c4",
+   "class_id": "graveyard",
+   "branch": "C",
+   "tier": 4,
+   "name": "Rest in Peace",
+   "sp_cost": 4,
+   "prereq": "gra_c3",
+   "min_level": 15,
+   "trigger": "passive",
+   "stat_mods": {
+    "atk": 1,
+    "hp": 0,
+    "def": 0,
+    "song": 0
+   },
+   "effect": "Finishing a foe, or recognizing a ghoul, restores some health to the Keeper."
+  }
+ ]
+}

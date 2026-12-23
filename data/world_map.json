@@ -1,0 +1,163 @@
+{
+  "art_note": "The road book draws assets/approved/map. These area bands still grant exploration. The old river, ferry, and graveyard rows stay ready false so a cell on the south road does not pretend to be those places. The ferry and the graveyard are regions on the approved map.",
+  "areas": [
+    {
+      "id": "brindle",
+      "map": "brindle",
+      "name": "Brindle Hollow",
+      "kind": "town",
+      "y0": 0,
+      "y1": 40,
+      "neighbors": ["road_north"],
+      "rect": [16, 8, 128, 40]
+    },
+    {
+      "id": "road_north",
+      "map": "south_road",
+      "name": "North stretch",
+      "kind": "road",
+      "y0": 0,
+      "y1": 11,
+      "neighbors": ["brindle", "road_camp"],
+      "rect": [64, 50, 32, 18]
+    },
+    {
+      "id": "road_camp",
+      "map": "south_road",
+      "name": "Winter camp",
+      "kind": "road",
+      "y0": 12,
+      "y1": 18,
+      "neighbors": ["road_north", "road_cairn"],
+      "rect": [64, 68, 32, 18]
+    },
+    {
+      "id": "road_cairn",
+      "map": "south_road",
+      "name": "The cairn stretch",
+      "kind": "road",
+      "y0": 19,
+      "y1": 27,
+      "neighbors": ["road_camp", "road_sign"],
+      "rect": [64, 86, 32, 18]
+    },
+    {
+      "id": "road_sign",
+      "map": "south_road",
+      "name": "The sign",
+      "kind": "road",
+      "y0": 28,
+      "y1": 35,
+      "neighbors": ["road_cairn", "road_ghoul"],
+      "rect": [64, 104, 32, 16]
+    },
+    {
+      "id": "road_ghoul",
+      "map": "south_road",
+      "name": "The meeting",
+      "kind": "road",
+      "y0": 36,
+      "y1": 45,
+      "neighbors": ["road_sign"],
+      "rect": [64, 120, 32, 22]
+    }
+  ],
+  "landmarks": [
+    {
+      "id": "brindle_hollow",
+      "map": "brindle",
+      "name": "Brindle Hollow",
+      "kind": "town",
+      "mission": true,
+      "with_area": "brindle",
+      "x": 18,
+      "y": 14,
+      "radius": 2,
+      "mark": [80, 28]
+    },
+    {
+      "id": "shrine",
+      "map": "brindle",
+      "name": "Tree shrine",
+      "kind": "shrine",
+      "x": 5,
+      "y": 7,
+      "radius": 2,
+      "mark": [36, 22]
+    },
+    {
+      "id": "camp",
+      "map": "south_road",
+      "name": "Winter camp",
+      "kind": "camp",
+      "mission": true,
+      "with_area": "road_camp",
+      "x": 13,
+      "y": 12,
+      "radius": 3,
+      "mark": [80, 76]
+    },
+    {
+      "id": "cairn",
+      "map": "south_road",
+      "name": "Mid-road cairn",
+      "kind": "cairn",
+      "x": 14,
+      "y": 20,
+      "radius": 3,
+      "mark": [80, 94]
+    },
+    {
+      "id": "edrun",
+      "map": "south_road",
+      "name": "Edrun",
+      "kind": "ghoul",
+      "mission": true,
+      "with_area": "road_ghoul",
+      "x": 11,
+      "y": 40,
+      "radius": 3,
+      "mark": [80, 130]
+    },
+    {
+      "id": "river",
+      "map": "south_road",
+      "name": "The river",
+      "kind": "river",
+      "ready": false,
+      "art": "pending",
+      "note": "Reserved for the revised map. Not drawn and not discovered until that art arrives.",
+      "x": 2,
+      "y": 44,
+      "radius": 2,
+      "mark": [24, 136],
+      "rect": [8, 132, 64, 8]
+    },
+    {
+      "id": "ferry",
+      "map": "south_road",
+      "name": "Ferry crossing",
+      "kind": "ferry",
+      "ready": false,
+      "art": "pending",
+      "note": "Reserved for the revised map. Not drawn and not discovered until that art arrives.",
+      "x": 3,
+      "y": 44,
+      "radius": 1,
+      "mark": [40, 136]
+    },
+    {
+      "id": "graveyard",
+      "map": "south_road",
+      "name": "Graveyard",
+      "kind": "graveyard",
+      "ready": false,
+      "art": "pending",
+      "note": "Reserved for the revised map. Not drawn and not discovered until that art arrives.",
+      "x": 18,
+      "y": 44,
+      "radius": 1,
+      "mark": [120, 136]
+    }
+  ]
+}

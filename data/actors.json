@@ -1,0 +1,168 @@
+{
+  "brindle": {
+    "title": "Brindle Hollow",
+    "atlas": "town",
+    "spawns": {
+      "default": [
+        18,
+        14
+      ],
+      "from_road": [
+        18,
+        16
+      ]
+    },
+    "people": [
+      {
+        "id": "bresk",
+        "name": "Auntie Bresk",
+        "sprite": "npc_bresk",
+        "x": 15,
+        "y": 16
+      },
+      {
+        "id": "linnet",
+        "name": "Linnet Cairn",
+        "sprite": "rival",
+        "x": 20,
+        "y": 16
+      },
+      {
+        "id": "nim",
+        "name": "Nim",
+        "sprite": "npc_nim",
+        "x": 6,
+        "y": 8
+      },
+      {
+        "id": "pell",
+        "name": "Pell",
+        "sprite": "npc_pell",
+        "x": 23,
+        "y": 9
+      },
+      {
+        "id": "ossa",
+        "name": "Ossa",
+        "sprite": "npc_ossa",
+        "x": 18,
+        "y": 12
+      },
+      {
+        "id": "tavi",
+        "name": "Tavi",
+        "sprite": "npc_tavi",
+        "x": 11,
+        "y": 13
+      },
+      {
+        "id": "shrine",
+        "name": "Tree shrine",
+        "sprite": "",
+        "x": 5,
+        "y": 7
+      },
+      {
+        "id": "fire",
+        "name": "Hearth",
+        "sprite": "fire",
+        "anim": "fire_ring",
+        "x": 16,
+        "y": 11
+      },
+      {
+        "id": "sky",
+        "name": "The sky",
+        "sprite": "",
+        "x": 20,
+        "y": 10
+      }
+    ]
+  },
+  "south_road": {
+    "title": "The South Road",
+    "atlas": "route",
+    "spawns": {
+      "north": [
+        7,
+        2
+      ],
+      "cairn": [
+        11,
+        22
+      ],
+      "past_cairn": [
+        11,
+        32
+      ]
+    },
+    "dusk_row": 16,
+    "night_row": 29,
+    "people": [
+      {
+        "id": "pit",
+        "name": "Drowned pit",
+        "sprite": "",
+        "x": 5,
+        "y": 10
+      },
+      {
+        "id": "elder",
+        "name": "Camp elder",
+        "sprite": "npc_elder",
+        "x": 12,
+        "y": 13
+      },
+      {
+        "id": "healer",
+        "name": "Camp healer",
+        "sprite": "npc_healer",
+        "x": 15,
+        "y": 13
+      },
+      {
+        "id": "campfire",
+        "name": "Camp fire",
+        "sprite": "fire",
+        "anim": "campfire",
+        "x": 13,
+        "y": 12
+      },
+      {
+        "id": "linnet",
+        "name": "Linnet Cairn",
+        "sprite": "rival",
+        "x": 11,
+        "y": 14
+      },
+      {
+        "id": "cache",
+        "name": "Mid-road Cairn",
+        "sprite": "cairn",
+        "x": 14,
+        "y": 20
+      },
+      {
+        "id": "sign",
+        "name": "Southern Road",
+        "sprite": "",
+        "x": 8,
+        "y": 30
+      },
+      {
+        "id": "bram",
+        "name": "Bram",
+        "sprite": "npc_bram",
+        "x": 9,
+        "y": 36
+      },
+      {
+        "id": "edrun",
+        "name": "Edrun",
+        "sprite": "ghoul",
+        "x": 11,
+        "y": 40
+      }
+    ]
+  }
+}

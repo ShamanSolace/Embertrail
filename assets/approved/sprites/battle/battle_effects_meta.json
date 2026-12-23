@@ -1,0 +1,664 @@
+{
+  "name": "battle_effects_v1",
+  "status": "approved",
+  "build_ready": true,
+  "approval": "Shaman Solace approved UEX items A-E (\"Yes to all\") 8:01 AM MST Dec 17, 2026; ghoul defeat look confirmed 9:15 PM MST Dec 17, 2026: \"Go still, step back and turn away, staying whole\".",
+  "palette": "palette/ember-palette.json v2.1-pass2-vibrancy (32 colours)",
+  "import": {
+    "filter": "nearest",
+    "mipmaps": false,
+    "fix_alpha_border": true,
+    "scaling": "integer only"
+  },
+  "generator": "src/battle_effects.py",
+  "sheets": {
+    "battle_ghoul_defeat": {
+      "path": "sprites/battle/battle_ghoul_defeat.png",
+      "case": "D",
+      "sheet_size": [
+        512,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "columns": 8,
+      "rows": 1,
+      "fps": 10,
+      "duration_ms": 800,
+      "loop": false,
+      "facing": "left (toward the party), matching sprites/battle/battle_ghoul.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 2,
+          "x": 128,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 3,
+          "x": 192,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 4,
+          "x": 256,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 5,
+          "x": 320,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 6,
+          "x": 384,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 7,
+          "x": 448,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "beats": [
+        {
+          "frames": [
+            0
+          ],
+          "beat": "goes still (idle pose, held)"
+        },
+        {
+          "frames": [
+            1
+          ],
+          "beat": "still; single brief vellum_light #e2c992 outer-outline beat (once, no strobe; skip under Fewer flashes)"
+        },
+        {
+          "frames": [
+            2
+          ],
+          "beat": "aurora_violet Static strokes over the figure (battle-only)"
+        },
+        {
+          "frames": [
+            3
+          ],
+          "beat": "Static strokes slow, fewer and shorter, dropping out"
+        },
+        {
+          "frames": [
+            4,
+            5
+          ],
+          "beat": "quiet recognition: shoulders drop, head lifts slightly toward the party"
+        },
+        {
+          "frames": [
+            6
+          ],
+          "beat": "steps back (rightward, away from the party), front foot drawn back"
+        },
+        {
+          "frames": [
+            7
+          ],
+          "beat": "turned away, staying whole, withdrawn toward the dark edge; hold, then exit"
+        }
+      ],
+      "end": "hold frame 7 briefly, then remove the ghoul (or leave it turned away at the edge); no fade",
+      "canon": [
+        "staying whole and human: no kneel, no dissolve, no parchment flecks, no ground mark",
+        "no gore, smoke or embers",
+        "ghoul stays a ragged, sad human"
+      ],
+      "supersedes": "mockup 07 ghoul section and the 8:00 AM kneel-and-flecks note are superseded by the 9:15 PM MST ruling"
+    },
+    "battle_rival_clergy_yield": {
+      "path": "sprites/battle/battle_rival_clergy_yield.png",
+      "case": "C",
+      "class": "clergy",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_clergy.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_clergy.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "weapon/staff/tool lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    },
+    "battle_rival_wanderer_yield": {
+      "path": "sprites/battle/battle_rival_wanderer_yield.png",
+      "case": "C",
+      "class": "wanderer",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_wanderer.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_wanderer.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "weapon/staff/tool lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    },
+    "battle_rival_prophet_yield": {
+      "path": "sprites/battle/battle_rival_prophet_yield.png",
+      "case": "C",
+      "class": "prophet",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_prophet.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_prophet.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "weapon/staff/tool lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    },
+    "battle_rival_hunter_yield": {
+      "path": "sprites/battle/battle_rival_hunter_yield.png",
+      "case": "C",
+      "class": "hunter",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_hunter.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_hunter.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "weapon/staff/tool lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0,
+      "note": "turned-away frame nudged 3 px right and spear angled so the trailing spear tip stays inside the 64 px frame"
+    },
+    "battle_rival_gatherer_yield": {
+      "path": "sprites/battle/battle_rival_gatherer_yield.png",
+      "case": "C",
+      "class": "gatherer",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_gatherer.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_gatherer.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "weapon/staff/tool lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    },
+    "battle_rival_coder_yield": {
+      "path": "sprites/battle/battle_rival_coder_yield.png",
+      "case": "C",
+      "class": "coder",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_coder.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_coder.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "weapon/staff/tool lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    },
+    "battle_rival_bard_yield": {
+      "path": "sprites/battle/battle_rival_bard_yield.png",
+      "case": "C",
+      "class": "bard",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_bard.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_bard.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "hands lowered in quiet concession, no drum",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0,
+      "drum": "omitted: Rival Bard yield frames have no drum (owner canon Dec 17, 2026: no drums anywhere). The approved battle_rival_bard.png still carries the drum; flagged, not changed."
+    },
+    "battle_rival_prince_yield": {
+      "path": "sprites/battle/battle_rival_prince_yield.png",
+      "case": "C",
+      "class": "prince",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_prince.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_prince.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "staff of office lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    },
+    "battle_rival_shaman_yield": {
+      "path": "sprites/battle/battle_rival_shaman_yield.png",
+      "case": "C",
+      "class": "shaman",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_shaman.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_shaman.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "weapon/staff/tool lowered in quiet concession",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    },
+    "battle_rival_woven_yield": {
+      "path": "sprites/battle/battle_rival_woven_yield.png",
+      "case": "C",
+      "class": "woven",
+      "sheet_size": [
+        128,
+        64
+      ],
+      "frame_size": [
+        64,
+        64
+      ],
+      "frames": 2,
+      "columns": 2,
+      "rows": 1,
+      "fps": 6,
+      "fps_range": [
+        5,
+        6
+      ],
+      "loop": false,
+      "hold_last": true,
+      "facing": "same orientation as sprites/battle/battle_rival_woven.png (drawn facing right; the battle HUD flips the foe with flip_h so it faces the party on the left)",
+      "source": "sprites/battle/battle_rival_woven.png",
+      "pivot": [
+        32,
+        60
+      ],
+      "frame_rects": [
+        {
+          "frame": 0,
+          "x": 0,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        },
+        {
+          "frame": 1,
+          "x": 64,
+          "y": 0,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "frames_desc": {
+        "0": "small flame sheltered and held low",
+        "1": "turned away from the party, staying whole, shoulders dropped"
+      },
+      "aurora_colours": 0
+    }
+  },
+  "not_included": {
+    "held_classes": [
+      "rogue",
+      "ferryman",
+      "graveyard_keeper"
+    ],
+    "reason": "AD-3 held, pending_signoff; no yield sheets drawn"
+  },
+  "shader_cases": {
+    "A": "battle entry: gilt outline + ordered 4x4 Bayer fill, shader only, no new art",
+    "E": "map story arrival: ink_night outline + ordered 4x4 Bayer fill, shader only, no new art",
+    "B": "party out: 1 px stagger then existing kneel_downed row, no grey modulate, no new art"
+  }
+}

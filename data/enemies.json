@@ -1,0 +1,16 @@
+[
+  {"id": "ash_wolf", "name": "Ash-Wolf", "family": "wildlife", "region": "ember_trail", "tier": "minor", "level": 1, "hp": 20, "atk": 6, "def": 1, "conditions": ["Shiver"], "recognition_only": false},
+  {"id": "mire_boar", "name": "Mire Boar", "family": "wildlife", "region": "ember_trail", "tier": "standard", "level": 2, "hp": 33, "atk": 8, "def": 1, "conditions": ["Stunned"], "recognition_only": false},
+  {"id": "road_raider", "name": "Road Raider", "family": "wildlands", "region": "ember_trail", "tier": "standard", "level": 3, "hp": 37, "atk": 10, "def": 1, "conditions": ["Strain"], "recognition_only": false},
+  {"id": "deserter_captain", "name": "Deserter Captain", "family": "wildlands", "region": "ember_trail", "tier": "tough", "level": 5, "hp": 74, "atk": 14, "def": 3, "conditions": ["Stunned", "Strain"], "recognition_only": false},
+  {"id": "edrun_ghoul", "name": "Edrun", "family": "ghoul", "region": "ember_trail", "tier": "standard", "level": 4, "hp": null, "atk": 11, "def": 2, "conditions": ["Shiver", "Strain", "Sigil"], "recognition_only": true},
+  {"id": "lost_one_stalker", "name": "Lost One Stalker", "family": "lost_ones", "region": "ember_trail", "tier": "standard", "level": 7, "hp": 55, "atk": 16, "def": 2, "conditions": ["Shiver", "Stunned"], "recognition_only": false},
+  {"id": "grafted_hound", "name": "Grafted Mutant", "family": "grafted_mutants", "region": "ember_trail", "tier": "tough", "level": 9, "hp": 102, "atk": 21, "def": 4, "conditions": ["Stunned", "Strain"], "recognition_only": false},
+  {"id": "ember_bandit_boss", "name": "Toll-Lord of the Ford", "family": "wildlands", "region": "ember_trail", "tier": "boss", "level": 10, "hp": 188, "atk": 24, "def": 5, "conditions": ["Stunned", "Strain"], "recognition_only": false},
+  {"id": "lost_one_ruin", "name": "Ruin Imperfect", "family": "lost_ones", "region": "northlight", "tier": "standard", "level": 12, "hp": 78, "atk": 23, "def": 3, "conditions": ["Stunned", "Shiver"], "recognition_only": false},
+  {"id": "echo_revenant", "name": "Echo Revenant", "family": "revenants", "region": "northlight", "tier": "standard", "level": 13, "hp": 82, "atk": 24, "def": 4, "conditions": ["Shiver", "Sigil"], "recognition_only": false},
+  {"id": "circuit_husk", "name": "Circuit-Touched Husk", "family": "circuit_touched", "region": "northlight", "tier": "tough", "level": 14, "hp": 138, "atk": 29, "def": 5, "conditions": ["Sigil", "Strain"], "recognition_only": false},
+  {"id": "greater_ghoul_warden", "name": "Archive-Bound Warden", "family": "greater_ghouls", "region": "northlight", "tier": "tough", "level": 15, "hp": null, "atk": 30, "def": 5, "conditions": ["Shiver", "Sigil", "Strain"], "recognition_only": true},
+  {"id": "aurora_giant", "name": "Flood-Gorge Giant", "family": "giants", "region": "northlight", "tier": "tough", "level": 17, "hp": 160, "atk": 34, "def": 6, "conditions": ["Stunned", "Shiver"], "recognition_only": false},
+  {"id": "southern_leviathan", "name": "Southern Storm-Horde", "family": "horde_weather", "region": "northlight", "tier": "boss", "level": 20, "hp": 312, "atk": 42, "def": 7, "conditions": ["Stunned", "Shiver", "Sigil"], "recognition_only": false}
+]

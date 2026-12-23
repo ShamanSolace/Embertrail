@@ -1,0 +1,1109 @@
+{
+  "schema_version": 1,
+  "project": "The Ember Trail and Northlight",
+  "status": "approved",
+  "build_ready": true,
+  "generated_by": "src/build_rivals.py",
+  "palette": {
+    "json": "palette/ember-palette.json",
+    "version": "2.1-pass2-vibrancy",
+    "swaps": "palette/rival_swaps.json"
+  },
+  "rule": "The rival always matches the player's chosen class and uses the same sprite base, with cloth shades flipped: dark cloth becomes light and light cloth becomes dark, within the 32 colours. Cloth-only flip: red accents (madder scarf and sash), skin, hair, tools, outlines and fire stay as they are. The rival updates whenever the player sprite changes: tier upgrade, new gear, silhouette change or palette shift.",
+  "tiers": [
+    "ember",
+    "guardian",
+    "ancestor_touch"
+  ],
+  "tier_source": "full-design-sheet.txt lines 798-801: practice-based class tiers Ember, Guardian, Ancestor-touch (not level-gated). A stage = tier + optional gear variant.",
+  "classes": [
+    "clergy",
+    "wanderer",
+    "prophet",
+    "hunter",
+    "gatherer",
+    "coder",
+    "bard",
+    "prince",
+    "shaman",
+    "woven",
+    "rogue",
+    "ferryman",
+    "graveyard_keeper"
+  ],
+  "held_classes": [],
+  "held_classes_note": "Empty since Dec 19, 2026: Rogue, Ferryman and Graveyard Keeper are part of the 13-class roster. Their rev 3 art was approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT and is build-ready.",
+  "pending_signoff_classes": [],
+  "naming": {
+    "ember": "sprites/walk/walk_<class>.png, sprites/walk/walk_rival_<class>.png, sprites/battle/battle_<class>.png, sprites/battle/battle_rival_<class>.png",
+    "guardian": "..._<class>_guardian.png / ..._rival_<class>_guardian.png",
+    "ancestor_touch": "..._<class>_ancestor_touch.png / ..._rival_<class>_ancestor_touch.png",
+    "gear_variant": "..._<class>_<tier>_<variant>.png / ..._rival_<class>_<tier>_<variant>.png (ember variant: ..._<class>_ember_<variant>.png)"
+  },
+  "frame_sizes": {
+    "walk": {
+      "frame": [
+        32,
+        48
+      ],
+      "sheet": [
+        128,
+        192
+      ],
+      "rows": [
+        "down",
+        "left",
+        "right",
+        "up"
+      ],
+      "frames_per_row": 4
+    },
+    "battle": {
+      "frame": [
+        64,
+        64
+      ],
+      "sheet": [
+        256,
+        320
+      ],
+      "rows": [
+        "idle_breath",
+        "cast",
+        "attack_lunge",
+        "hit",
+        "kneel_downed"
+      ],
+      "exceptions": {
+        "ferryman": {
+          "sheet": [
+            256,
+            384
+          ],
+          "rows": [
+            "idle_breath",
+            "cast",
+            "attack_lunge",
+            "hit",
+            "kneel_downed",
+            "net_throw"
+          ],
+          "note": "row 5 net_throw (4 frames); player and rival"
+        }
+      }
+    }
+  },
+  "battle_sheet_sizes": {
+    "clergy": [
+      256,
+      320
+    ],
+    "wanderer": [
+      256,
+      320
+    ],
+    "prophet": [
+      256,
+      320
+    ],
+    "hunter": [
+      256,
+      320
+    ],
+    "gatherer": [
+      256,
+      320
+    ],
+    "coder": [
+      256,
+      320
+    ],
+    "bard": [
+      256,
+      320
+    ],
+    "prince": [
+      256,
+      320
+    ],
+    "shaman": [
+      256,
+      320
+    ],
+    "woven": [
+      256,
+      320
+    ],
+    "rogue": [
+      256,
+      320
+    ],
+    "ferryman": [
+      256,
+      384
+    ],
+    "graveyard_keeper": [
+      256,
+      320
+    ]
+  },
+  "lookup": {
+    "clergy": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_clergy.png",
+          "battle": "sprites/battle/battle_clergy.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_clergy.png",
+          "battle": "sprites/battle/battle_rival_clergy.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_clergy_guardian.png",
+          "battle": "sprites/battle/battle_clergy_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_clergy_guardian.png",
+          "battle": "sprites/battle/battle_rival_clergy_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_clergy_ancestor_touch.png",
+          "battle": "sprites/battle/battle_clergy_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_clergy_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_clergy_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "wanderer": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_wanderer.png",
+          "battle": "sprites/battle/battle_wanderer.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_wanderer.png",
+          "battle": "sprites/battle/battle_rival_wanderer.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_wanderer_guardian.png",
+          "battle": "sprites/battle/battle_wanderer_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_wanderer_guardian.png",
+          "battle": "sprites/battle/battle_rival_wanderer_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_wanderer_ancestor_touch.png",
+          "battle": "sprites/battle/battle_wanderer_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_wanderer_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_wanderer_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "prophet": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_prophet.png",
+          "battle": "sprites/battle/battle_prophet.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_prophet.png",
+          "battle": "sprites/battle/battle_rival_prophet.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_prophet_guardian.png",
+          "battle": "sprites/battle/battle_prophet_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_prophet_guardian.png",
+          "battle": "sprites/battle/battle_rival_prophet_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_prophet_ancestor_touch.png",
+          "battle": "sprites/battle/battle_prophet_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_prophet_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_prophet_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "hunter": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_hunter.png",
+          "battle": "sprites/battle/battle_hunter.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_hunter.png",
+          "battle": "sprites/battle/battle_rival_hunter.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_hunter_guardian.png",
+          "battle": "sprites/battle/battle_hunter_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_hunter_guardian.png",
+          "battle": "sprites/battle/battle_rival_hunter_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_hunter_ancestor_touch.png",
+          "battle": "sprites/battle/battle_hunter_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_hunter_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_hunter_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "gatherer": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_gatherer.png",
+          "battle": "sprites/battle/battle_gatherer.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_gatherer.png",
+          "battle": "sprites/battle/battle_rival_gatherer.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_gatherer_guardian.png",
+          "battle": "sprites/battle/battle_gatherer_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_gatherer_guardian.png",
+          "battle": "sprites/battle/battle_rival_gatherer_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_gatherer_ancestor_touch.png",
+          "battle": "sprites/battle/battle_gatherer_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_gatherer_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_gatherer_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "coder": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_coder.png",
+          "battle": "sprites/battle/battle_coder.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_coder.png",
+          "battle": "sprites/battle/battle_rival_coder.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_coder_guardian.png",
+          "battle": "sprites/battle/battle_coder_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_coder_guardian.png",
+          "battle": "sprites/battle/battle_rival_coder_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_coder_ancestor_touch.png",
+          "battle": "sprites/battle/battle_coder_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_coder_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_coder_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "bard": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_bard.png",
+          "battle": "sprites/battle/battle_bard.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_bard.png",
+          "battle": "sprites/battle/battle_rival_bard.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_bard_guardian.png",
+          "battle": "sprites/battle/battle_bard_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_bard_guardian.png",
+          "battle": "sprites/battle/battle_rival_bard_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_bard_ancestor_touch.png",
+          "battle": "sprites/battle/battle_bard_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_bard_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_bard_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "prince": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_prince.png",
+          "battle": "sprites/battle/battle_prince.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_prince.png",
+          "battle": "sprites/battle/battle_rival_prince.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_prince_guardian.png",
+          "battle": "sprites/battle/battle_prince_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_prince_guardian.png",
+          "battle": "sprites/battle/battle_rival_prince_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_prince_ancestor_touch.png",
+          "battle": "sprites/battle/battle_prince_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_prince_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_prince_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "shaman": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_shaman.png",
+          "battle": "sprites/battle/battle_shaman.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_shaman.png",
+          "battle": "sprites/battle/battle_rival_shaman.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_shaman_guardian.png",
+          "battle": "sprites/battle/battle_shaman_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_shaman_guardian.png",
+          "battle": "sprites/battle/battle_rival_shaman_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_shaman_ancestor_touch.png",
+          "battle": "sprites/battle/battle_shaman_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_shaman_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_shaman_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "woven": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_woven.png",
+          "battle": "sprites/battle/battle_woven.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_woven.png",
+          "battle": "sprites/battle/battle_rival_woven.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "pending_signoff",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ]
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_woven_guardian.png",
+          "battle": "sprites/battle/battle_woven_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_woven_guardian.png",
+          "battle": "sprites/battle/battle_rival_woven_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_woven_ancestor_touch.png",
+          "battle": "sprites/battle/battle_woven_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_woven_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_woven_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "rogue": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_rogue.png",
+          "battle": "sprites/battle/battle_rogue.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_rogue.png",
+          "battle": "sprites/battle/battle_rival_rogue.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "approved",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ],
+        "note": "revision 3 art (Rogue, Ferryman, Graveyard Keeper), drawn by src/held_classes.py; included in the 13-class roster; approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT; build-ready",
+        "build_ready": true,
+        "approval": "approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT (\"Approve both sets for EmberBot\", UEX sign-off card): Rogue, Ferryman and Graveyard Keeper rev 3, player and rival sheets"
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_rogue_guardian.png",
+          "battle": "sprites/battle/battle_rogue_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_rogue_guardian.png",
+          "battle": "sprites/battle/battle_rival_rogue_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_rogue_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rogue_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_rogue_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_rogue_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "ferryman": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_ferryman.png",
+          "battle": "sprites/battle/battle_ferryman.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_ferryman.png",
+          "battle": "sprites/battle/battle_rival_ferryman.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "approved",
+        "battle_sheet": [
+          256,
+          384
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed",
+          "net_throw"
+        ],
+        "rival_battle_sheet": [
+          256,
+          384
+        ],
+        "note": "revision 3 art (Rogue, Ferryman, Graveyard Keeper), drawn by src/held_classes.py; included in the 13-class roster; approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT; build-ready",
+        "build_ready": true,
+        "approval": "approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT (\"Approve both sets for EmberBot\", UEX sign-off card): Rogue, Ferryman and Graveyard Keeper rev 3, player and rival sheets"
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_ferryman_guardian.png",
+          "battle": "sprites/battle/battle_ferryman_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_ferryman_guardian.png",
+          "battle": "sprites/battle/battle_rival_ferryman_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_ferryman_ancestor_touch.png",
+          "battle": "sprites/battle/battle_ferryman_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_ferryman_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_ferryman_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    },
+    "graveyard_keeper": {
+      "ember": {
+        "player": {
+          "walk": "sprites/walk/walk_graveyard_keeper.png",
+          "battle": "sprites/battle/battle_graveyard_keeper.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_graveyard_keeper.png",
+          "battle": "sprites/battle/battle_rival_graveyard_keeper.png"
+        },
+        "exists": {
+          "player_walk": true,
+          "player_battle": true,
+          "rival_walk": true,
+          "rival_battle": true
+        },
+        "status": "approved",
+        "battle_sheet": [
+          256,
+          320
+        ],
+        "battle_rows": [
+          "idle_breath",
+          "cast",
+          "attack_lunge",
+          "hit",
+          "kneel_downed"
+        ],
+        "rival_battle_sheet": [
+          256,
+          320
+        ],
+        "note": "revision 3 art (Rogue, Ferryman, Graveyard Keeper), drawn by src/held_classes.py; included in the 13-class roster; approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT; build-ready",
+        "build_ready": true,
+        "approval": "approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT (\"Approve both sets for EmberBot\", UEX sign-off card): Rogue, Ferryman and Graveyard Keeper rev 3, player and rival sheets"
+      },
+      "guardian": {
+        "player": {
+          "walk": "sprites/walk/walk_graveyard_keeper_guardian.png",
+          "battle": "sprites/battle/battle_graveyard_keeper_guardian.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_graveyard_keeper_guardian.png",
+          "battle": "sprites/battle/battle_rival_graveyard_keeper_guardian.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      },
+      "ancestor_touch": {
+        "player": {
+          "walk": "sprites/walk/walk_graveyard_keeper_ancestor_touch.png",
+          "battle": "sprites/battle/battle_graveyard_keeper_ancestor_touch.png"
+        },
+        "rival": {
+          "walk": "sprites/walk/walk_rival_graveyard_keeper_ancestor_touch.png",
+          "battle": "sprites/battle/battle_rival_graveyard_keeper_ancestor_touch.png"
+        },
+        "exists": {
+          "player_walk": false,
+          "player_battle": false,
+          "rival_walk": false,
+          "rival_battle": false
+        },
+        "status": "pending_base_art"
+      }
+    }
+  },
+  "variants": {},
+  "variants_format": {
+    "key": "<class>/<tier>/<variant>",
+    "value": {
+      "class": "hunter",
+      "tier": "guardian",
+      "variant": "winter_cloak",
+      "player": {
+        "walk": "sprites/walk/walk_hunter_guardian_winter_cloak.png",
+        "battle": "sprites/battle/battle_hunter_guardian_winter_cloak.png"
+      },
+      "rival": {
+        "walk": "sprites/walk/walk_rival_hunter_guardian_winter_cloak.png",
+        "battle": "sprites/battle/battle_rival_hunter_guardian_winter_cloak.png"
+      },
+      "exists": {
+        "player_walk": true,
+        "player_battle": true,
+        "rival_walk": false,
+        "rival_battle": false
+      },
+      "status": "pending_rival_generation"
+    },
+    "fallback": "If the variant key is absent, use lookup[class][tier]."
+  },
+  "status_values": {
+    "pending_signoff": "player and rival sheets exist on disk; waiting for Shaman Solace sign-off; not build-ready",
+    "pending_rival_generation": "player sheet exists but a rival sheet is missing; run src/build_rivals.py",
+    "pending_base_art": "no player art for this tier yet",
+    "pending_redesign": "Rogue, Ferryman or Graveyard Keeper ember base not present",
+    "approved": "player and rival sheets exist and were approved by Shaman Solace; build-ready"
+  },
+  "sync_triggers": {
+    "tier_up": "Player reached Guardian or Ancestor-touch. Look up lookup[class][new_tier]; if the player uses a gear variant, look up variants[class/new_tier/variant] first. Swap BOTH rival sheets (walk and battle) to rival.walk and rival.battle. If status is pending_base_art, keep the current rival and request art.",
+    "gear_change": "Player equipped or removed gear that changes the sprite. Build key class/tier/variant; use variants[key] if present, else lookup[class][tier]. Swap both rival sheets.",
+    "silhouette_change": "Player sprite base was redrawn (new outline, proportions or gear shape). Use the same lookup as gear_change and swap both rival sheets. If the rival files are older than the player files, run src/build_rivals.py --check-stale, then regenerate.",
+    "palette_change": "palette/ember-palette.json changed. Rerun src/build_rivals.py --write after the player sheets are re-rendered (tables are keyed on names, so no table edits are needed unless cloth ramps changed), then reload both rival sheets for the current class/tier/variant."
+  },
+  "totals": {
+    "rival_sheets_needed_min": 78,
+    "rival_sheets_existing": 26,
+    "player_sheets_existing": 26,
+    "rival_sheets_needed_incl_variants": 78,
+    "original_10_classes_min": 60,
+    "existing_rival_walk": 13,
+    "existing_rival_battle": 13,
+    "formula": "13 classes x 3 tiers x 2 (walk + battle) = 78 rival sheets minimum; original 10 classes = 60; each gear variant adds up to 2 more"
+  },
+  "unrecognised_player_files": [
+    "sprites/battle/battle_bard_guard_item.png",
+    "sprites/battle/battle_clergy_guard_item.png",
+    "sprites/battle/battle_coder_guard_item.png",
+    "sprites/battle/battle_gatherer_guard_item.png",
+    "sprites/battle/battle_ghoul_defeat.png",
+    "sprites/battle/battle_hunter_guard_item.png",
+    "sprites/battle/battle_prince_guard_item.png",
+    "sprites/battle/battle_prophet_guard_item.png",
+    "sprites/battle/battle_shaman_guard_item.png",
+    "sprites/battle/battle_wanderer_guard_item.png",
+    "sprites/battle/battle_woven_guard_item.png"
+  ],
+  "approval": "Rogue, Ferryman and Graveyard Keeper rev 3 (last pending classes) approved by Colemon / Shaman Solace Dec 19, 2026 4:50 AM MT; ember-tier rival lookups build-ready for all 13 classes",
+  "rebuild_warning": "src/build_rivals.py regenerates pending_signoff_classes, the top-level status and the held-class notes as pending; do not rerun it without re-applying the Dec 19, 2026 4:50 AM MT approval."
+}

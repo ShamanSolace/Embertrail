@@ -1,0 +1,59 @@
+{
+  "note": "Approved 2026-12-17 9:27 PM MT. Scripts read these bases. HP, ATK, and DEF scale with level. Ghouls stay recognition and survival.",
+  "hp_per_level_step": 1,
+  "atk_step_num": 3,
+  "atk_step_den": 2,
+  "classes": {
+    "prince": {"hp": 32, "hp_per": 5, "atk": 8, "def": 3, "def_every": 4},
+    "hunter": {"hp": 30, "hp_per": 5, "atk": 10, "def": 2, "def_every": 5},
+    "wanderer": {"hp": 30, "hp_per": 4, "atk": 9, "def": 2, "def_every": 4},
+    "clergy": {"hp": 28, "hp_per": 4, "atk": 8, "def": 2, "def_every": 4},
+    "gatherer": {"hp": 28, "hp_per": 4, "atk": 7, "def": 2, "def_every": 5},
+    "shaman": {"hp": 26, "hp_per": 4, "atk": 9, "def": 2, "def_every": 5},
+    "woven": {"hp": 25, "hp_per": 4, "atk": 10, "def": 1, "def_every": 5},
+    "coder": {"hp": 25, "hp_per": 4, "atk": 8, "def": 2, "def_every": 5},
+    "prophet": {"hp": 24, "hp_per": 4, "atk": 8, "def": 1, "def_every": 5},
+    "bard": {"hp": 26, "hp_per": 4, "atk": 8, "def": 1, "def_every": 5},
+    "rogue": {"hp": 25, "hp_per": 4, "atk": 10, "def": 1, "def_every": 5},
+    "ferryman": {"hp": 30, "hp_per": 5, "atk": 8, "def": 2, "def_every": 4},
+    "graveyard": {"hp": 31, "hp_per": 5, "atk": 8, "def": 3, "def_every": 4}
+  },
+  "damage": {
+    "variance_center": 10,
+    "variance_div": 2,
+    "minimum": 1,
+    "crit_at": 16,
+    "crit_flat": 3,
+    "crit_percent_num": 1,
+    "crit_percent_den": 4,
+    "glance_at": 5,
+    "glance_penalty": 2
+  },
+  "stances": {
+    "press_atk": 2,
+    "press_def": -2,
+    "guard_def": 3,
+    "guard_atk": -2,
+    "guard_condition_at": 13,
+    "open_condition_at": 10
+  },
+  "conditions": {
+    "stunned_atk": -2,
+    "stunned_heavy_atk": -3,
+    "shiver_def": -2,
+    "strain_atk": -2,
+    "sigil_dmg": 1
+  },
+  "mend_percent": 40,
+  "purge_percent": 20,
+  "camp_full_percent": 100,
+  "camp_partial_percent": 50,
+  "ghoul_hesitate_margin": 6,
+  "GHOUL_CHIP_HP": true,
+  "ghoul_chip": {
+    "ember_trail": {"min": 2, "max": 4},
+    "northlight": {"min": 5, "max": 8}
+  },
+  "bench_xp_percent": 50,
+  "active_party_max": 4
+}

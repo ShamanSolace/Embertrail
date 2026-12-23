@@ -1,0 +1,4 @@
+{
+  "core": ["gatherer", "bard", "hunter"],
+  "fill": ["clergy", "wanderer", "prophet", "prince", "coder", "shaman", "woven", "rogue", "ferryman", "graveyard"]
+}

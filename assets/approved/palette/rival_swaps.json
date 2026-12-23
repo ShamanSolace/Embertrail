@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "status": "pending_signoff",
+  "build_ready": false,
+  "description": "Per-class rival colour-swap tables for src/build_rivals.py. Keys and values are palette NAMES from palette/ember-palette.json, so a palette value change only needs a rerun. Only cloth is listed: any colour not in a table (madder scarf/sash and other red accents, skin, hair, tools, leather, boots, gilt, fire/lantern colours, ink_night outlines) is copied unchanged. Swap tables are applied simultaneously, so chained entries such as parchment -> parchment_shadow -> timber_brown do not cascade.",
+  "rule": "The rival uses the same sprite base as the player's chosen class with cloth shades flipped (dark cloth becomes light, light becomes dark) inside the 32 colours. Red accents (madder scarf and sash), skin, hair, tools, outlines and fire are not flipped (cloth-only flip, Shaman Solace).",
+  "never_flip": [
+    "madder",
+    "skin_deep",
+    "skin_brown",
+    "skin_tan",
+    "skin_fair",
+    "ember_orange",
+    "flame_gold",
+    "flame_heart",
+    "gilt",
+    "ink_night"
+  ],
+  "protect_outer_outline": true,
+  "protect_outer_outline_note": "Pixels on the outer silhouette (touching transparency, 8-neighbour, within their own frame) keep their colour, so bold dark outlines never flip, even for the Shaman whose cloth shadow is ink_night.",
+  "legacy_colour_aliases": {
+    "_note": "Older renders may carry earlier values of renamed-in-place colours. Input pixels with these RGB values are read as the named colour; output is always written with the CURRENT values from ember-palette.json. v2.0 = 15:33 pass 2; v1 = first pass.",
+    "v2.0_pass2": {
+      "121814": "spruce_black",
+      "1f2b24": "spruce_dark",
+      "3b4532": "spruce_mid",
+      "2e2419": "earth_dark",
+      "493625": "earth_mid",
+      "684b33": "timber_brown",
+      "d9c49a": "vellum_light",
+      "b89562": "parchment",
+      "87683f": "parchment_shadow",
+      "b58a3a": "gilt"
+    },
+    "v1": {
+      "33443a": "spruce_mid",
+      "9c7a4e": "parchment_shadow",
+      "c9a878": "parchment",
+      "e8d3a8": "vellum_light",
+      "c9a04e": "gilt"
+    }
+  },
+  "cloth_ramp_flips": {
+    "_note": "Reference: how characters.flip_ramp maps each cloth ramp (light, mid, shadow) for the re-rendered rivals.",
+    "night": {
+      "slate_blue": "snow_light",
+      "slate_shadow": "snow_grey",
+      "night_blue": "slate_light"
+    },
+    "slate": {
+      "slate_light": "snow_grey",
+      "slate_blue": "slate_light",
+      "slate_shadow": "slate_blue"
+    },
+    "earth": {
+      "timber_brown": "vellum_light",
+      "earth_mid": "parchment",
+      "earth_dark": "parchment_shadow"
+    },
+    "earthd": {
+      "earth_mid": "snow_white",
+      "earth_dark": "vellum_light",
+      "spruce_black": "parchment"
+    },
+    "spruce": {
+      "spruce_mid": "snow_white",
+      "spruce_dark": "snow_light",
+      "spruce_black": "snow_grey"
+    },
+    "ink": {
+      "slate_shadow": "snow_white",
+      "night_blue": "snow_light",
+      "ink_night": "snow_grey"
+    },
+    "pshadow": {
+      "parchment": "parchment_shadow",
+      "parchment_shadow": "timber_brown",
+      "timber_brown": "earth_mid"
+    },
+    "ember_lining": {
+      "ember_deep": "vellum_light",
+      "earth_dark": "ember_deep"
+    },
+    "felt": {
+      "earth_mid": "snow_white",
+      "earth_dark": "vellum_light",
+      "spruce_black": "parchment"
+    },
+    "wool_grey_shawl": {
+      "snow_grey": "slate_light",
+      "slate_light": "slate_blue",
+      "slate_blue": "slate_shadow"
+    }
+  },
+  "classes": {
+    "clergy": {
+      "cloth_parts": {
+        "robe/hood/sleeves": "night"
+      },
+      "swap": {
+        "slate_blue": "snow_light",
+        "slate_shadow": "snow_grey",
+        "night_blue": "slate_light"
+      }
+    },
+    "wanderer": {
+      "cloth_parts": {
+        "coat/sleeves": "earth",
+        "trousers": "earthd"
+      },
+      "swap": {
+        "timber_brown": "vellum_light",
+        "earth_mid": "parchment",
+        "earth_dark": "parchment_shadow",
+        "spruce_black": "parchment"
+      },
+      "ambiguous_colours": {
+        "timber_brown": "also hair_brown and pack leather",
+        "earth_mid": "also hair, pack, boots; trousers map it to snow_white",
+        "earth_dark": "also hair, boots; trousers map it to vellum_light",
+        "spruce_black": "also boots and hair shadow"
+      }
+    },
+    "prophet": {
+      "cloth_parts": {
+        "robe/hood": "slate"
+      },
+      "swap": {
+        "slate_light": "snow_grey",
+        "slate_blue": "slate_light",
+        "slate_shadow": "slate_blue"
+      }
+    },
+    "hunter": {
+      "cloth_parts": {
+        "coat/sleeves": "earthd",
+        "trousers": "spruce"
+      },
+      "swap": {
+        "earth_mid": "snow_white",
+        "earth_dark": "vellum_light",
+        "spruce_black": "parchment",
+        "spruce_mid": "snow_white",
+        "spruce_dark": "snow_light"
+      },
+      "ambiguous_colours": {
+        "spruce_black": "trousers map it to snow_grey; also boots and hair shadow",
+        "earth_mid": "also hair_dark",
+        "earth_dark": "also hair_dark"
+      }
+    },
+    "gatherer": {
+      "cloth_parts": {
+        "coat/sleeves": "spruce",
+        "trousers": "earth"
+      },
+      "swap": {
+        "spruce_mid": "snow_white",
+        "spruce_dark": "snow_light",
+        "spruce_black": "snow_grey",
+        "timber_brown": "vellum_light",
+        "earth_mid": "parchment",
+        "earth_dark": "parchment_shadow"
+      },
+      "ambiguous_colours": {
+        "timber_brown": "also pouches/basket wood",
+        "earth_mid": "also leather",
+        "earth_dark": "also boots and hair shadow"
+      }
+    },
+    "coder": {
+      "cloth_parts": {
+        "coat/hood": "night"
+      },
+      "swap": {
+        "slate_blue": "snow_light",
+        "slate_shadow": "snow_grey",
+        "night_blue": "slate_light"
+      }
+    },
+    "bard": {
+      "cloth_parts": {
+        "coat/sleeves": "slate",
+        "trousers": "spruce"
+      },
+      "swap": {
+        "slate_light": "snow_grey",
+        "slate_blue": "slate_light",
+        "slate_shadow": "slate_blue",
+        "spruce_mid": "snow_white",
+        "spruce_dark": "snow_light",
+        "spruce_black": "snow_grey"
+      },
+      "ambiguous_colours": {
+        "spruce_black": "also boots"
+      }
+    },
+    "prince": {
+      "cloth_parts": {
+        "coat/sleeves": "earth",
+        "trousers": "earthd"
+      },
+      "swap": {
+        "timber_brown": "vellum_light",
+        "earth_mid": "parchment",
+        "earth_dark": "parchment_shadow",
+        "spruce_black": "parchment"
+      },
+      "ambiguous_colours": {
+        "earth_mid": "trousers map it to snow_white; also boots",
+        "earth_dark": "trousers map it to vellum_light; also boots",
+        "spruce_black": "also boots"
+      }
+    },
+    "shaman": {
+      "cloth_parts": {
+        "robe/hood": "ink",
+        "hem lining": "ember"
+      },
+      "swap": {
+        "slate_shadow": "snow_white",
+        "night_blue": "snow_light",
+        "ink_night": "snow_grey",
+        "ember_deep": "vellum_light",
+        "earth_dark": "ember_deep"
+      },
+      "conditional": {
+        "ink_night": {
+          "to": "snow_grey",
+          "only_if": "interior_and_all_neighbours_in",
+          "neighbours": [
+            "ink_night",
+            "night_blue",
+            "slate_shadow"
+          ],
+          "why": "ink_night is both the bold outline/interior lines and the Shaman's cloth shadow. Only interior ink_night whose 8 neighbours are all ink-ramp cloth is treated as cloth shadow; outer outline, interior lines beside skin/lining/staff and the eyes stay ink_night."
+        }
+      },
+      "ambiguous_colours": {
+        "ember_deep": "lining mid stays ember_deep in the re-render",
+        "earth_dark": "also boots"
+      }
+    },
+    "woven": {
+      "cloth_parts": {
+        "robe/hood": "pshadow"
+      },
+      "swap": {
+        "parchment": "parchment_shadow",
+        "parchment_shadow": "timber_brown",
+        "timber_brown": "earth_mid"
+      }
+    },
+    "rogue": {
+      "status": "pending_signoff",
+      "cloth_parts": {
+        "tunic": "earthd",
+        "trousers": "night",
+        "hood/capelet": "spruce",
+        "mask scarf": "mask_earth (= earth ramp)"
+      },
+      "swap": {
+        "spruce_mid": "snow_grey",
+        "spruce_dark": "slate_light",
+        "spruce_black": "slate_blue",
+        "earth_mid": "parchment_shadow",
+        "earth_dark": "earth_mid",
+        "timber_brown": "parchment_shadow",
+        "slate_blue": "slate_light",
+        "slate_shadow": "slate_blue",
+        "night_blue": "slate_shadow"
+      },
+      "ambiguous_colours": {
+        "spruce_black": "hood/capelet shadow and tunic shadow both go to slate_blue; also boots",
+        "earth_mid": "tunic and mask; also leather jerkin/pouches",
+        "earth_dark": "tunic and mask shadow; also boots",
+        "timber_brown": "jerkin highlight; also mask"
+      },
+      "revision": "revision 2 (Colemon / Shaman Solace, Dec 16 3:42-3:44 PM): hood + mask kept; grey rival rule",
+      "grey_rival_rule": "Owner 3:43 PM: the Rogue rival is a muted grey, not white, so it does not blow out on snow. Same base, cloth-only flip, but targets are mid greys: hood/capelet -> snow_grey/slate_light/slate_blue, tunic and mask -> warm grey earth tones (parchment_shadow/earth_mid/earth_dark), trousers -> slate_light/slate_blue/slate_shadow. Never snow_white or snow_light on large areas.",
+      "accents_never_flipped": [
+        "madder (face edge, sash)",
+        "slate_blue is cloth here: the blue capelet binding is slate_blue and follows the hood flip",
+        "gilt (buckle, pommel)"
+      ]
+    },
+    "ferryman": {
+      "status": "pending_signoff",
+      "cloth_parts": {
+        "long oilskin coat": "oilskin (= slate_light/slate_blue/slate_shadow)",
+        "felt hat": "felt (= earthd ramp)"
+      },
+      "swap": {
+        "slate_light": "snow_grey",
+        "slate_blue": "slate_light",
+        "slate_shadow": "slate_blue",
+        "night_blue": "slate_light",
+        "earth_mid": "snow_white",
+        "earth_dark": "vellum_light",
+        "spruce_black": "parchment"
+      },
+      "ambiguous_colours": {
+        "slate_shadow": "also trousers shadow",
+        "earth_mid": "also boots/oar",
+        "earth_dark": "also boots",
+        "spruce_black": "also boots",
+        "slate_light": "also iron-grey details"
+      },
+      "revision": "revision 2: pole replaced by oar, coiled net roll at the hip, net_throw battle row (sheet 256x384), richer blue oilskin",
+      "accents_never_flipped": [
+        "madder (neckerchief)",
+        "gilt (lantern frame, net floats)",
+        "parchment/vellum_light/parchment_shadow (net)",
+        "timber_brown (oar)"
+      ]
+    },
+    "graveyard_keeper": {
+      "status": "pending_signoff",
+      "cloth_parts": {
+        "patched coat": "earth",
+        "felt cap": "felt (= earthd ramp)",
+        "wool shawl": "wool_grey"
+      },
+      "swap": {
+        "timber_brown": "vellum_light",
+        "earth_mid": "parchment",
+        "earth_dark": "parchment_shadow",
+        "spruce_black": "parchment",
+        "snow_grey": "slate_light",
+        "slate_light": "slate_blue",
+        "slate_blue": "slate_shadow"
+      },
+      "ambiguous_colours": {
+        "earth_mid": "cap maps it to snow_white",
+        "earth_dark": "cap maps it to vellum_light; also boots",
+        "slate_blue": "also spade iron shadow"
+      },
+      "revision": "revision 2: grey hair (not flipped), blue and small madder patches, gilt lantern frame and ledger clasp",
+      "accents_never_flipped": [
+        "gilt (lantern frame, ledger clasp)",
+        "madder (small patch)",
+        "slate_blue patch follows the shawl flip",
+        "grey hair (snow_grey/slate_light/slate_blue)"
+      ]
+    }
+  },
+  "tier_overrides": {
+    "_note": "Optional. Key '<class>/<tier>' -> {\"swap\": {...}, \"conditional\": {...}} replaces the class table for that tier, e.g. if Guardian or Ancestor-touch art changes the cloth ramps. Absent = use the class table.",
+    "_format_example": {
+      "hunter/guardian": {
+        "swap": {
+          "spruce_mid": "snow_white"
+        }
+      }
+    }
+  },
+  "variant_overrides": {
+    "_note": "Optional. Key '<class>/<tier>/<variant>' -> {\"swap\": {...}} for a gear variant whose cloth differs. Absent = use the tier override, else the class table.",
+    "_format_example": {
+      "hunter/guardian/winter_cloak": {
+        "swap": {
+          "slate_shadow": "snow_grey"
+        }
+      }
+    }
+  }
+}

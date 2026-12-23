@@ -1,0 +1,15 @@
+[
+  {"class": "clergy", "opening": "You keep a book of names. I keep mine in the people who still answer to them. We'll see whose list is longer by spring."},
+  {"class": "wanderer", "opening": "Three segments to the camp. I walked them last winter and came back. Walk them well, and maybe they'll remember us both."},
+  {"class": "prophet", "opening": "You hear the flare before it crests. I hear who in town is listening to whom. Tell me which one matters more out here."},
+  {"class": "hunter", "opening": "Good tracks by the gate. Mine. I marked this stretch before you ever saw it, and I don't mind sharing, as long as it's clear who came first."},
+  {"class": "gatherer", "opening": "You've a full basket and a careful hand. So have I. The camp will judge us by what we leave behind, not what we carry in."},
+  {"class": "coder", "opening": "Notes in the margin, is it? I keep mine too. A comment only counts if someone comes back and reads it."},
+  {"class": "bard", "opening": "Sing well. I'll sing too. A chorus needs willing voices, and this town hasn't decided yet whose song it knows."},
+  {"class": "prince", "opening": "A public word is a heavy thing to carry. I've given mine here already. Let's see which of us the gate remembers."},
+  {"class": "shaman", "opening": "You practice at the fire and they call it a gift. I practice too, and no one calls it anything. The town will learn from whichever of us bothers to teach it."},
+  {"class": "woven", "opening": "You pay for what you know with what you remember. I just write mine down and carry the paper. Tell me the name from before. I'll keep it with my maps, in case you ever want it back."},
+  {"class": "rogue", "opening": "You open what's locked and call it fair. So do I. The difference is which of us the town will still let back through the gate."},
+  {"class": "ferryman", "opening": "You know the crossings, and so do I. One boat on this water gets trusted, and it's the one that comes back for the people left on the bank."},
+  {"class": "graveyard", "opening": "You tend the stones. I tend the ones still standing. Between us, maybe nobody in this town goes unremembered."}
+]

@@ -1,0 +1,12 @@
+Monogram is a free Creative Commons Zero pixel font by Vinícius Menézio (datagoblin, @vmenezio).
+
+https://datagoblin.itch.io/monogram
+https://gitlab.com/datagoblin/monogram
+
+The typeface is CC0 1.0 Universal. The files committed here are monogram-extended.ttf and monogram-extended-italic.ttf from that GitLab repository (source/itch/html-tester/). The base monogram.ttf does not include the em dash or curly quotes, so body text uses the extended face from the same release. Italic thoughts use monogram-extended-italic.
+
+To the extent possible under law, Vinícius Menézio has waived all copyright and related or neighboring rights to Monogram. You can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission.
+
+Special thanks, from the author's credits:
+Ateş Göral (@atesgoral) for the bitmap font converter.
+Éric Araujo (@merwok_) for the initial PICO-8 port.
